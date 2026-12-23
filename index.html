@@ -1,884 +1,873 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delmour Limited Ltd | Construction Products</title>
-<meta name="description" content="Shop waterproofing, concrete admixtures, iron oxide, injection mortar, exterior paints and construction products from Delmour Limited Ltd.">
-
-<style>
-:root {
-  --blue: #5145dc;
-  --navy: #111827;
-  --text: #242424;
-  --muted: #777;
-  --border: #e8e8e8;
-  --white: #fff;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--white);
-  color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 14px;
-}
-a { color: inherit; text-decoration: none; }
-button, input { font: inherit; }
-
-.topbar {
-  height: 35px;
-  padding: 0 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #f7f7f7;
-  color: #666;
-  font-size: 11px;
-}
-.topbar a:hover { color: var(--blue); }
-
-header {
-  height: 76px;
-  padding: 0 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid var(--border);
-  background: #fff;
-}
-.brand {
-  font-size: 21px;
-  font-weight: 800;
-  letter-spacing: .7px;
-  color: var(--navy);
-}
-.brand span { color: var(--blue); }
-nav {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-  font-size: 12px;
-}
-nav a:hover { color: var(--blue); }
-.menu-button {
-  display: none;
-  background: none;
-  border: 0;
-  font-size: 23px;
-  cursor: pointer;
-}
-
-.search-area {
-  max-width: 1120px;
-  margin: 22px auto;
-  padding: 0 24px;
-  display: flex;
-  gap: 8px;
-}
-.search-area input {
-  flex: 1;
-  min-width: 0;
-  height: 39px;
-  border: 1px solid #ddd;
-  padding: 0 13px;
-  outline: none;
-}
-.search-area input:focus { border-color: var(--blue); }
-.search-area button,
-.blue-button {
-  background: var(--blue);
-  color: white;
-  border: 0;
-  border-radius: 3px;
-  padding: 0 18px;
-  height: 39px;
-  cursor: pointer;
-  font-size: 11px;
-}
-.search-area button:hover,
-.blue-button:hover { background: #3930b8; }
-
-.hero {
-  max-width: 1120px;
-  padding: 0 24px;
-  margin: 25px auto 48px;
-}
-.hero-image {
-  height: 245px;
-  width: 100%;
-  overflow: hidden;
-  background:
-    linear-gradient(90deg,rgba(10,17,34,.65),rgba(10,17,34,.08)),
-    url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=85") center/cover;
-  display: flex;
-  align-items: center;
-  padding: 35px;
-}
-.hero-copy { color: white; max-width: 500px; }
-.hero-copy h1 {
-  font-size: 29px;
-  line-height: 1.2;
-  margin: 0 0 12px;
-}
-.hero-copy p {
-  font-size: 13px;
-  line-height: 1.7;
-  margin: 0 0 18px;
-}
-.hero-copy a {
-  display: inline-block;
-  background: var(--blue);
-  color: white;
-  padding: 11px 17px;
-  font-size: 11px;
-  border-radius: 3px;
-}
-
-.section {
-  max-width: 1120px;
-  margin: 0 auto 58px;
-  padding: 0 24px;
-}
-.section-heading {
-  text-align: center;
-  margin-bottom: 27px;
-}
-.section-heading h2 {
-  font-size: 22px;
-  margin: 0 0 9px;
-  color: #171717;
-}
-.section-heading p {
-  font-size: 11px;
-  color: #888;
-  margin: 0;
-}
-.category-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 13px;
-}
-.category-card {
-  min-height: 105px;
-  padding: 18px 10px;
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  text-align: center;
-  transition: border .2s, box-shadow .2s;
-}
-.category-card:hover {
-  border-color: var(--blue);
-  box-shadow: 0 3px 12px rgba(0,0,0,.06);
-}
-.category-icon {
-  height: 29px;
-  font-size: 23px;
-  margin-bottom: 8px;
-}
-.category-card h3 {
-  font-size: 12px;
-  margin: 0 0 6px;
-}
-.category-card p {
-  font-size: 10px;
-  color: #999;
-  margin: 0;
-}
-
-.product-section { margin-top: 55px; }
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0,1fr));
-  gap: 25px 20px;
-}
-.product-card { min-width: 0; }
-.product-photo {
-  height: 185px;
-  width: 100%;
-  display: block;
-  object-fit: cover;
-  background: #eee;
-}
-.product-details { padding: 10px 4px 3px; }
-.product-category {
-  color: #888;
-  text-transform: uppercase;
-  font-size: 9px;
-  letter-spacing: .6px;
-}
-.product-name {
-  font-size: 14px;
-  font-weight: 600;
-  margin: 7px 0;
-}
-.product-rating {
-  color: #e3a42b;
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-.product-description {
-  color: #777;
-  font-size: 11px;
-  line-height: 1.6;
-  margin: 8px 0;
-  min-height: 17px;
-}
-.product-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  margin-top: 11px;
-}
-.product-price {
-  font-weight: 700;
-  font-size: 14px;
-}
-.product-price small {
-  font-size: 10px;
-  font-weight: 400;
-  color: #888;
-}
-.enquire {
-  background: var(--blue);
-  color: white;
-  border: 0;
-  border-radius: 3px;
-  padding: 8px 12px;
-  font-size: 10px;
-  cursor: pointer;
-}
-.enquire:hover { background: #3930b8; }
-
-.price-note {
-  max-width: 1120px;
-  margin: -30px auto 45px;
-  padding: 0 24px;
-  font-size: 10px;
-  color: #999;
-  line-height: 1.6;
-}
-
-.no-results {
-  display: none;
-  text-align: center;
-  padding: 30px;
-  color: #777;
-  font-size: 13px;
-}
-
-.callout {
-  background: var(--navy);
-  color: white;
-  padding: 29px 6%;
-}
-.callout-inner {
-  max-width: 1120px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
-.callout h2 { font-size: 18px; margin: 0 0 8px; }
-.callout p { font-size: 11px; color: #b9bfcc; margin: 0; }
-.callout a {
-  display: inline-block;
-  background: var(--blue);
-  color: white;
-  padding: 10px 15px;
-  border-radius: 3px;
-  font-size: 11px;
-  white-space: nowrap;
-}
-
-footer {
-  background: var(--navy);
-  border-top: 1px solid #303849;
-  color: white;
-  padding: 28px 6%;
-}
-.footer-inner {
-  max-width: 1120px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  gap: 25px;
-}
-footer h3 { font-size: 14px; margin: 0 0 10px; }
-footer p, footer a {
-  color: #b9bfcc;
-  font-size: 11px;
-  line-height: 1.8;
-}
-footer a:hover { color: white; }
-.copyright {
-  max-width: 1120px;
-  margin: 20px auto 0;
-  padding-top: 15px;
-  border-top: 1px solid #303849;
-  color: #929aaa;
-  font-size: 10px;
-}
-
-@media(max-width:700px) {
-  header { height: auto; min-height: 67px; flex-wrap: wrap; }
-  .menu-button { display: block; }
-  nav {
-    display: none;
-    width: 100%;
-    padding: 12px 0 18px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DELMOURA TRADING LTD | Online Shopping UK</title>
+  <meta name="description"
+    content="DELMOURA TRADING LTD is a UK-based e-commerce and dropshipping business offering home appliances, home & garden, beauty and everyday consumer products.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #172033;
+      background: #fff;
+      line-height: 1.6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    button {
+      font-family: inherit;
+    }
+    .container {
+      width: 92%;
+      max-width: 1200px;
+      margin: auto;
+    }
+    /* HEADER */
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e8eaf0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav {
+      min-height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: .3px;
+      white-space: nowrap;
+    }
+    .logo span {
+      color: #4f46e5;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: #4b5563;
+    }
+    nav a:hover {
+      color: #4f46e5;
+    }
+    .cart {
+      background: #4f46e5;
+      color: white !important;
+      padding: 10px 17px;
+      border-radius: 8px;
+    }
+    /* HERO */
+    .hero {
+      background:
+        radial-gradient(circle at 90% 20%, #dfe3ff 0, transparent 30%),
+        linear-gradient(135deg, #f7f8ff, #eef1ff);
+      padding: 90px 0;
+    }
+    .hero-content {
+      max-width: 800px;
+    }
+    .badge {
+      display: inline-block;
+      background: #e4e7ff;
+      color: #4338ca;
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      color: #111827;
+      margin-bottom: 20px;
+    }
+    .hero h1 span {
+      color: #4f46e5;
+    }
+    .hero p {
+      max-width: 700px;
+      color: #5b6475;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+    .buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 23px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary {
+      background: #4f46e5;
+      color: white;
+    }
+    .btn-primary:hover {
+      background: #4338ca;
+    }
+    .btn-secondary {
+      background: white;
+      border: 1px solid #d9dce5;
+      color: #374151;
+    }
+    /* SECTION */
+    section {
+      padding: 75px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+    .section-title h2 {
+      font-size: 34px;
+      color: #111827;
+      margin-bottom: 10px;
+    }
+    .section-title p {
+      color: #6b7280;
+      max-width: 650px;
+      margin: auto;
+    }
+    /* CONTENT IMAGES */
+    .hero-layout { display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:45px; }
+    .hero-content { max-width:100%; }
+    .hero-photo { width:100%; height:390px; object-fit:cover; border-radius:22px; box-shadow:0 18px 45px rgba(25,35,70,.16); }
+    .category { padding:0 0 22px; overflow:hidden; }
+    .category-photo { display:block; width:100%; height:155px; object-fit:cover; margin-bottom:18px; }
+    .category-icon { display:none; }
+    .category h3, .category p { margin-left:14px; margin-right:14px; }
+    .about-visual { display:flex; flex-direction:column; gap:20px; }
+    .about-photo { width:100%; height:260px; object-fit:cover; border-radius:16px; display:block; }
+    /* CATEGORIES */
+    .categories {
+      background: #fff;
+    }
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .category {
+      border: 1px solid #e7e9ef;
+      border-radius: 15px;
+      padding: 30px 20px;
+      text-align: center;
+      background: #fff;
+      transition: .25s;
+    }
+    .category:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(20, 30, 60, .08);
+      border-color: #cdd1ff;
+    }
+    .category-icon {
+      width: 65px;
+      height: 65px;
+      margin: auto auto 15px;
+      border-radius: 15px;
+      background: #eef0ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 32px;
+    }
+    .category h3 {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+    .category p {
+      color: #777f8e;
+      font-size: 13px;
+    }
+     .product-image {
+    height: 240px;
+    overflow: hidden;
+    background: #f5f5f5;
+    position: relative;
   }
-  nav.open { display: flex; }
-  .hero-image { height: 200px; padding: 22px; }
-  .hero-copy h1 { font-size: 23px; }
-  .category-grid { grid-template-columns: repeat(2,1fr); }
-  .product-grid { grid-template-columns: 1fr; }
-  .product-photo { height: 190px; }
-  .callout-inner, .footer-inner { flex-direction: column; align-items: flex-start; }
-}
-</style>
+  .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s ease;
+  }
+  .product:hover .product-image img {
+    transform: scale(1.06);
+  }
+  .product-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    background: #4f46e5;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 5px;
+  }
+  .product-info {
+    padding: 20px;
+  }
+  .product-info p {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 8px 0;
+  }
+    .product-category {
+      color: #6b7280;
+      font-size: 11px;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+    .product h3 {
+      font-size: 17px;
+      margin: 6px 0;
+      color: #111827;
+    }
+    .rating {
+      color: #f59e0b;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    .price {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .price strong {
+      font-size: 19px;
+      color: #111827;
+    }
+    .add-btn {
+      border: none;
+      background: #4f46e5;
+      color: white;
+      padding: 9px 13px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .add-btn:hover {
+      background: #4338ca;
+    }
+    /* PROMO */
+    .promo {
+      background: #111827;
+      color: white;
+      padding: 55px 0;
+    }
+    .promo-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .promo h2 {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+    .promo p {
+      color: #cbd5e1;
+    }
+    .promo .btn {
+      background: #4f46e5;
+      white-space: nowrap;
+    }
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+    .about-text h2 {
+      font-size: 34px;
+      margin-bottom: 18px;
+      color: #111827;
+    }
+    .about-text p {
+      color: #5f6878;
+      margin-bottom: 15px;
+    }
+    .about-box {
+      background: #f7f8fc;
+      padding: 32px;
+      border-radius: 15px;
+      border: 1px solid #e9ebf1;
+    }
+    .about-box h3 {
+      margin-bottom: 18px;
+    }
+    .about-box ul {
+      list-style: none;
+    }
+    .about-box li {
+      margin-bottom: 12px;
+      color: #4b5563;
+    }
+    .about-box li::before {
+      content: "✓";
+      color: #4f46e5;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+    /* CONTACT */
+    .contact {
+      background: #111827;
+      color: white;
+    }
+    .contact-content {
+      max-width: 750px;
+      margin: auto;
+      text-align: center;
+    }
+    .contact h2 {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+    .contact p {
+      color: #cbd5e1;
+      margin-bottom: 25px;
+    }
+    .email {
+      display: inline-block;
+      background: #4f46e5;
+      color: white;
+      padding: 14px 23px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    /* FOOTER */
+    footer {
+      background: #0b1120;
+      color: #94a3b8;
+      padding: 28px 0;
+    }
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .footer-company {
+      color: white;
+      font-weight: bold;
+      margin-bottom: 3px;
+    }
+    .copyright {
+      font-size: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+    }
+    /* MOBILE */
+    @media (max-width: 900px) {
+      nav {
+        display: none;
+      }
+      .category-grid,
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about-grid,
+      .hero-layout {
+        grid-template-columns: 1fr;
+      }
+      .hero-photo { height:320px; }
+      .promo-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+    @media (max-width: 600px) {
+      .hero {
+        padding: 65px 0;
+      }
+      .hero h1 {
+        font-size: 36px;
+      }
+      .hero p {
+        font-size: 16px;
+      }
+      .hero-photo { height:250px; }
+      .about-photo { height:220px; }
+      .category-grid,
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      .section-title h2,
+      .about-text h2 {
+        font-size: 28px;
+      }
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
-
 <body>
-
-<div class="topbar">
-  <span>Welcome to Delmour Limited Ltd</span>
-  <a href="mailto:info@delmourlimitedltd.com">info@delmourlimitedltd.com</a>
-</div>
-
+<!-- HEADER -->
 <header>
-  <a class="brand" href="#home">DELMOUR <span>LIMITED LTD</span></a>
-  <button class="menu-button" onclick="toggleMenu()" aria-label="Open menu">☰</button>
-  <nav id="navigation">
-    <a href="#home">Home</a>
-    <a href="#categories">Categories</a>
-    <a href="#products">Products</a>
-    <a href="#contact">Contact Us</a>
-  </nav>
+  <div class="container nav">
+    <div class="logo">
+      DELMOURA <span>TRADING</span> LTD
+    </div>
+    <nav>
+      <a href="https://www.rajentersprises.com/#categories">Categories</a>
+      <a href="https://www.rajentersprises.com/#products">Products</a>
+      <a href="https://www.rajentersprises.com/#about">About</a>
+      <a href="https://www.rajentersprises.com/#contact" class="cart">Contact Us</a>
+    </nav>
+  </div>
 </header>
-
-<div class="search-area">
-  <input id="productSearch" type="search" placeholder="Search Products..." aria-label="Search products">
-  <button onclick="searchProducts()">Search</button>
-</div>
-
-<main id="home">
-
+<!-- HERO -->
 <section class="hero">
-  <div class="hero-image">
-    <div class="hero-copy">
-      <h1>Quality Construction Products</h1>
-      <p>Discover waterproofing solutions, construction chemicals, coatings and specialist building materials.</p>
-      <a href="#products">Explore Products</a>
+  <div class="container hero-layout">
+    <div class="hero-content">
+      <div class="badge">
+        🇬🇧 UK Online Retail & Dropshipping
+      </div>
+      <h1>
+        Everyday Products.<br>
+        <span>Delivered Simply.</span>
+      </h1>
+      <p>
+        DELMOURA TRADING LTD is a UK-based e-commerce and
+        dropshipping business offering practical products for
+        home, garden, beauty and everyday living.
+      </p>
+      <div class="buttons">
+        <a href="https://www.rajentersprises.com/#products" class="btn btn-primary">
+          Shop Products
+        </a>
+        <a href="https://www.rajentersprises.com/#categories" class="btn btn-secondary">
+          Browse Categories
+        </a>
+      </div>
+    </div>
+    <img class="hero-photo"
+      src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1200&q=85"
+      alt="Bright modern kitchen and home lifestyle"
+      loading="eager">
+  </div>
+</section>
+<!-- CATEGORIES -->
+<section id="categories" class="categories">
+  <div class="container">
+    <div class="section-title">
+      <h2>Shop by Category</h2>
+      <p>
+        Explore some of the product categories available through
+        our online retail business.
+      </p>
+    </div>
+    <div class="category-grid">
+      <a href="https://www.rajentersprises.com/#products" class="category">
+        <img class="category-photo" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=85" alt="Modern home appliances in a kitchen" loading="lazy">
+        <h3>Home Appliances</h3>
+        <p>
+          Practical appliances for everyday home use.
+        </p>
+      </a>
+      <a href="https://www.rajentersprises.com/#products" class="category">
+        <img class="category-photo" src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=85" alt="Green home garden plants" loading="lazy">
+        <h3>Home & Garden</h3>
+        <p>
+          Useful products for your home and garden.
+        </p>
+      </a>
+      <a href="https://www.rajentersprises.com/#products" class="category">
+        <img class="category-photo" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=85" alt="Beauty and skincare products" loading="lazy">
+        <h3>Beauty & Personal Care</h3>
+        <p>
+          Everyday beauty and personal care essentials.
+        </p>
+      </a>
+      <a href="https://www.rajentersprises.com/#products" class="category">
+        <img class="category-photo" src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=800&q=85" alt="Everyday shopping essentials" loading="lazy">
+        <h3>Everyday Essentials</h3>
+        <p>
+          Convenient products for everyday living.
+        </p>
+      </a>
     </div>
   </div>
 </section>
-
-<section class="section" id="categories">
-  <div class="section-heading">
-    <h2>Shop by Category</h2>
-    <p>Explore our range of construction products and specialist materials.</p>
-  </div>
-
-  <div class="category-grid">
-    <a class="category-card" href="#water-proofing">
-      <div class="category-icon">🏠</div>
-      <h3>Water Proofing</h3>
-      <p>15 products listed</p>
-    </a>
-    <a class="category-card" href="#concrete-admixture">
-      <div class="category-icon">🧱</div>
-      <h3>Concrete Admixture</h3>
-      <p>7 products listed</p>
-    </a>
-    <a class="category-card" href="#iron-oxide">
-      <div class="category-icon">🎨</div>
-      <h3>Iron Oxide</h3>
-      <p>7 products listed</p>
-    </a>
-    <a class="category-card" href="#injection-mortar">
-      <div class="category-icon">🛠️</div>
-      <h3>Injection Mortar</h3>
-      <p>6 products listed</p>
-    </a>
-    <a class="category-card" href="#exterior-paints">
-      <div class="category-icon">🏢</div>
-      <h3>Exterior Paints</h3>
-      <p>5 products listed</p>
-    </a>
-    <a class="category-card" href="#bituminous-coating">
-      <div class="category-icon">🛢️</div>
-      <h3>Bituminous Coating</h3>
-      <p>4 products listed</p>
-    </a>
-    <a class="category-card" href="#dr-fixit">
-      <div class="category-icon">💧</div>
-      <h3>Dr Fixit Waterproofing Chemicals</h3>
-      <p>3 products listed</p>
-    </a>
-    <a class="category-card" href="#tile-spacer">
-      <div class="category-icon">◫</div>
-      <h3>Tile Spacer</h3>
-      <p>3 products listed</p>
-    </a>
+<section id="products" class="products">
+  <div class="container">
+    <div class="section-title">
+      <h2>Featured Products</h2>
+      <p>
+        Discover practical products for your home, garden,
+        beauty and everyday lifestyle.
+      </p>
+    </div>
+    <div class="product-grid">
+      <!-- PRODUCT 1 -->
+      <div class="product">
+        <div class="product-image">
+          <span class="product-tag">POPULAR</span>
+          <img
+            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=85"
+            alt="Coffee maker"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Home Appliances
+          </div>
+          <h3>Modern Coffee Maker</h3>
+          <div class="rating">★★★★★</div>
+          <p>
+            Stylish coffee maker for convenient everyday use.
+          </p>
+          <div class="price">
+            <strong>£29.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Modern Coffee Maker')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 2 -->
+      <div class="product">
+        <div class="product-image">
+          <span class="product-tag">NEW</span>
+          <img
+            src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?auto=format&fit=crop&w=900&q=85"
+            alt="Kitchen blender"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Kitchen
+          </div>
+          <h3>Kitchen Blender</h3>
+          <div class="rating">★★★★★</div>
+          <p>
+            Compact blender suitable for smoothies and everyday drinks.
+          </p>
+          <div class="price">
+            <strong>£24.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Kitchen Blender')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 3 -->
+      <div class="product">
+        <div class="product-image">
+          <span class="product-tag">GARDEN</span>
+          <img
+            src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=85"
+            alt="Home garden products"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Home & Garden
+          </div>
+          <h3>Garden Essentials</h3>
+          <div class="rating">★★★★☆</div>
+          <p>
+            Practical gardening products for everyday home use.
+          </p>
+          <div class="price">
+            <strong>£19.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Garden Essentials')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 4 -->
+      <div class="product">
+        <div class="product-image">
+          <span class="product-tag">BEAUTY</span>
+          <img
+            src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=85"
+            alt="Skincare products"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Beauty & Personal Care
+          </div>
+          <h3>Skincare Essentials</h3>
+          <div class="rating">★★★★★</div>
+          <p>
+            Everyday skincare and personal care essentials.
+          </p>
+          <div class="price">
+            <strong>£14.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Skincare Essentials')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 5 -->
+      <div class="product">
+        <div class="product-image">
+          <span class="product-tag">HOME</span>
+          <img
+            src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=85"
+            alt="Home interior and storage"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Home & Storage
+          </div>
+          <h3>Home Organisation</h3>
+          <div class="rating">★★★★☆</div>
+          <p>
+            Smart and practical solutions for an organised home.
+          </p>
+          <div class="price">
+            <strong>£12.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Home Organisation')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 6 -->
+      <div class="product">
+        <div class="product-image">
+          <span class="product-tag">TECH</span>
+          <img
+            src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85"
+            alt="Wireless earbuds"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Electronics
+          </div>
+          <h3>Wireless Earbuds</h3>
+          <div class="rating">★★★★★</div>
+          <p>
+            Compact wireless audio designed for everyday listening.
+          </p>
+          <div class="price">
+            <strong>£22.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Wireless Earbuds')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 7 -->
+      <div class="product">
+        <div class="product-image">
+          <img
+            src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
+            alt="Beauty products"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Beauty
+          </div>
+          <h3>Beauty Care Collection</h3>
+          <div class="rating">★★★★★</div>
+          <p>
+            Carefully selected beauty and self-care essentials.
+          </p>
+          <div class="price">
+            <strong>£18.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Beauty Care Collection')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- PRODUCT 8 -->
+      <div class="product">
+        <div class="product-image">
+          <img
+            src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=900&q=85"
+            alt="Household cleaning products"
+            loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-category">
+            Household
+          </div>
+          <h3>Home Cleaning Essentials</h3>
+          <div class="rating">★★★★☆</div>
+          <p>
+            Useful household products for everyday cleaning.
+          </p>
+          <div class="price">
+            <strong>£11.99</strong>
+            <button
+              class="add-btn"
+              onclick="addToCart('Home Cleaning Essentials')">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
-
-<section class="section product-section" id="products">
-  <div class="section-heading">
-    <h2>Featured Products</h2>
-    <p>Browse selected products from our construction materials catalogue.</p>
-  </div>
-
-  <div class="product-grid" id="productGrid">
-
-    <!-- WATER PROOFING -->
-    <article class="product-card" id="water-proofing" data-search="water proofing app membrane">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="APP waterproofing membrane">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">APP Water Proofing Membrane</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Brand: Tiki · Roof waterproofing · 1 mtr x 10 mtr roll.</p>
-        <div class="product-bottom">
-          <span class="product-price">£15.19 <small>/ sq ft*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=APP%20Water%20Proofing%20Membrane">Enquire Now</a>
-        </div>
+<!-- PROMOTION -->
+<section class="promo">
+  <div class="container">
+    <div class="promo-content">
+      <div>
+        <h2>Quality Products for Everyday Life</h2>
+        <p>
+          Shop practical consumer products from our growing online range.
+        </p>
       </div>
-    </article>
-
-    <article class="product-card" data-search="water proofing crystalline compound fosroc">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1100&q=85" alt="Crystalline waterproofing compound">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Crystalline Waterproofing Compound</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Brand: Fosroc · Powder form · 15 Kg packaging.</p>
-        <div class="product-bottom">
-          <span class="product-price">£0.76 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Crystalline%20Waterproofing%20Compound">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="fosroc brushbond rfx waterproofing">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1100&q=85" alt="Fosroc Brushbond RFX">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Fosroc Brushbond RFX</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Elastomeric cementitious coating for waterproofing.</p>
-        <div class="product-bottom">
-          <span class="product-price">£19.41 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Brushbond%20RFX">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="starproof bituminous elastomeric liquid membrane">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85" alt="Starproof bituminous liquid membrane">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">STARPROOF Bituminous Elastomeric Liquid Membrane</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Liquid bituminous elastomeric waterproofing membrane.</p>
-        <div class="product-bottom">
-          <span class="product-price">£2.70 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=STARPROOF%20Liquid%20Membrane">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="waterproofing applicator service">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Waterproofing applicator service">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Waterproofing Applicator Service</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Roof waterproofing service. Labour and material included in listing.</p>
-        <div class="product-bottom">
-          <span class="product-price">£0.21 <small>/ sq ft*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Waterproofing%20Applicator%20Service">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="tapecrete waterproof coating chemical cico">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1100&q=85" alt="Tapecrete waterproof coating">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Tapecrete Waterproof Coating Chemical</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Brand: Cico · Acrylic polymer · Roof application.</p>
-        <div class="product-bottom">
-          <span class="product-price">£29.53 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Tapecrete%20Waterproof%20Coating">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="dr fixit zycosil plus waterproofing">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=85" alt="Dr Fixit Zycosil Plus">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Dr Fixit Zycosil Plus</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Reactive organosilane-based waterproofing agent.</p>
-        <div class="product-bottom">
-          <span class="product-price">£19.41 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20Zycosil%20Plus">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="dr fixit 301 pidicrete urp">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1100&q=85" alt="Dr Fixit 301 Pidicrete URP">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Dr Fixit 301 PIDICRETE URP</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Polymer-based waterproofing and concrete repair product.</p>
-        <div class="product-bottom">
-          <span class="product-price">£40.50 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20301%20PIDICRETE%20URP">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="water based elastomeric damproof">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Water based elastomeric damproof">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Water Based Elastomeric Damproof</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Water-based exterior waterproofing compound.</p>
-        <div class="product-bottom">
-          <span class="product-price">£1.69 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Water%20Based%20Elastomeric%20Damproof">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="fosroc conplast wl xtra">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=1100&q=85" alt="Fosroc Conplast WL Xtra">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Fosroc Conplast WL Xtra</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Liquid concrete and mortar waterproofing admixture.</p>
-        <div class="product-bottom">
-          <span class="product-price">£0.72 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Conplast%20WL%20Xtra">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="silicone repellent water dr fixit">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Silicone repellent water">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">Silicone Repellent Water</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Water repellent treatment for exterior brick and stone.</p>
-        <div class="product-bottom">
-          <span class="product-price">£2.70 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Silicone%20Repellent%20Water">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="starproof resin based waterproof coating">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="Starproof resin waterproof coating">
-      <div class="product-details">
-        <div class="product-category">Water Proofing</div>
-        <h3 class="product-name">STARPROOF Resin Based Waterproof Coating</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Flexible synthetic resin-based waterproof coating.</p>
-        <div class="product-bottom">
-          <span class="product-price">£2.53 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=STARPROOF%20Resin%20Coating">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- CONCRETE ADMIXTURE -->
-    <article class="product-card" id="concrete-admixture" data-search="fosroc shuttering oil">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85" alt="Fosroc shuttering oil">
-      <div class="product-details">
-        <div class="product-category">Concrete Admixture</div>
-        <h3 class="product-name">Fosroc Shuttering Oil</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Water-based formwork release agent. Fosroc brand.</p>
-        <div class="product-bottom">
-          <span class="product-price">£1.69 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Shuttering%20Oil">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="fosroc cebex 100">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1100&q=85" alt="Fosroc Cebex 100">
-      <div class="product-details">
-        <div class="product-category">Concrete Admixture</div>
-        <h3 class="product-name">Fosroc Cebex 100</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Powder admixture for grout strength and stability.</p>
-        <div class="product-bottom">
-          <span class="product-price">£0.51 <small>/ Pack*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Cebex%20100">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- IRON OXIDE -->
-    <article class="product-card" id="iron-oxide" data-search="tata red excel synthetic oxide">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1100&q=85" alt="Tata Red Excel Synthetic Oxide">
-      <div class="product-details">
-        <div class="product-category">Iron Oxide</div>
-        <h3 class="product-name">Tata Red Excel Synthetic Oxide</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Red construction-grade powder pigment. 25 Kg packaging.</p>
-        <div class="product-bottom">
-          <span class="product-price">£29.53 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Tata%20Red%20Excel%20Synthetic%20Oxide">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="tata pigment synthetic red oxide">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1501472312651-726afe119ff1?auto=format&fit=crop&w=1100&q=85" alt="Tata Pigment Synthetic Red Oxide">
-      <div class="product-details">
-        <div class="product-category">Iron Oxide</div>
-        <h3 class="product-name">Tata Pigment Synthetic Red Oxide</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Technical-grade red powder pigment. 25 Kg packaging.</p>
-        <div class="product-bottom">
-          <span class="product-price">£1.10 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Tata%20Pigment%20Red%20Oxide">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- INJECTION MORTAR -->
-    <article class="product-card" id="injection-mortar" data-search="epoxy fischer 360">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1100&q=85" alt="Epoxy Fischer 360">
-      <div class="product-details">
-        <div class="product-category">Injection Mortar</div>
-        <h3 class="product-name">Epoxy Fischer 360</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Epoxy injection mortar for construction anchoring.</p>
-        <div class="product-bottom">
-          <span class="product-price">£8.27 <small>/ Piece*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Epoxy%20Fischer%20360">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="pvc injection grouting nozzle">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1100&q=85" alt="PVC injection grouting nozzle">
-      <div class="product-details">
-        <div class="product-category">Injection Mortar</div>
-        <h3 class="product-name">PVC Injection Grouting Nozzle</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">PVC industrial nozzle. 4 inch length.</p>
-        <div class="product-bottom">
-          <span class="product-price">£0.42 <small>/ Piece*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=PVC%20Injection%20Grouting%20Nozzle">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="fischer injection mortar fis v 360">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=1100&q=85" alt="Fischer Injection Mortar Fis V 360">
-      <div class="product-details">
-        <div class="product-category">Injection Mortar</div>
-        <h3 class="product-name">Fischer Injection Mortar Fis V 360</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">High-strength chemical injection mortar for construction.</p>
-        <div class="product-bottom">
-          <span class="product-price">£8.10 <small>/ Piece*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fischer%20Injection%20Mortar%20Fis%20V%20360">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- EXTERIOR PAINTS -->
-    <article class="product-card" id="exterior-paints" data-search="gloss oil based snowcem unigloss">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Gloss Oil Based Snowcem Unigloss">
-      <div class="product-details">
-        <div class="product-category">Exterior Paints</div>
-        <h3 class="product-name">Gloss Oil Based Snowcem Unigloss</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Gloss finish wall paint. Snowcem brand.</p>
-        <div class="product-bottom">
-          <span class="product-price">£4.22 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Snowcem%20Unigloss">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="epoxy metal primer">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1100&q=85" alt="Epoxy Metal Primer">
-      <div class="product-details">
-        <div class="product-category">Exterior Paints</div>
-        <h3 class="product-name">Epoxy Metal Primer</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Industrial-grade metal primer with anti-corrosive protection.</p>
-        <div class="product-bottom">
-          <span class="product-price">£3.80 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Epoxy%20Metal%20Primer">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="zinc chromate yellow primer">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1560439514-4e9645039924?auto=format&fit=crop&w=1100&q=85" alt="Zinc Chromate Yellow Primer">
-      <div class="product-details">
-        <div class="product-category">Exterior Paints</div>
-        <h3 class="product-name">Zinc Chromate Yellow Primer</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Industrial liquid anti-corrosion primer.</p>
-        <div class="product-bottom">
-          <span class="product-price">£1.01 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Zinc%20Chromate%20Yellow%20Primer">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- BITUMINOUS COATING -->
-    <article class="product-card" id="bituminous-coating" data-search="shalitex primer bitumen primer">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85" alt="ShaliTex Primer">
-      <div class="product-details">
-        <div class="product-category">Bituminous Coating</div>
-        <h3 class="product-name">ShaliTex Primer (Bitumen Primer)</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Solvent-based bituminous primer for surface preparation.</p>
-        <div class="product-bottom">
-          <span class="product-price">£32.51 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=ShaliTex%20Primer">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="product-card" data-search="waterproofing bitumen primer">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="Waterproofing Bitumen Primer">
-      <div class="product-details">
-        <div class="product-category">Bituminous Coating</div>
-        <h3 class="product-name">Waterproofing Bitumen Primer</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Water-based primer for bitumen roofing and waterproofing.</p>
-        <div class="product-bottom">
-          <span class="product-price">£0.84 <small>/ Kg*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Waterproofing%20Bitumen%20Primer">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- DR FIXIT -->
-    <article class="product-card" id="dr-fixit" data-search="dr fixit waterproofing chemicals">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=85" alt="Dr Fixit Waterproofing Chemicals">
-      <div class="product-details">
-        <div class="product-category">Dr Fixit Waterproofing Chemicals</div>
-        <h3 class="product-name">Dr Fixit Waterproofing Chemicals</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">SBR latex-based liquid waterproofing and bonding agent.</p>
-        <div class="product-bottom">
-          <span class="product-price">£1.86 <small>/ Litre*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20Waterproofing%20Chemicals">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- TILE SPACER -->
-    <article class="product-card" id="tile-spacer" data-search="plastic tile leveller">
-      <img class="product-photo" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1100&q=85" alt="Plastic Tile Leveller">
-      <div class="product-details">
-        <div class="product-category">Tile Spacer</div>
-        <h3 class="product-name">Plastic Tile Leveller</h3>
-        <div class="product-rating">★★★★★</div>
-        <p class="product-description">Tile levelling accessories. 3mm and 5mm sizes.</p>
-        <div class="product-bottom">
-          <span class="product-price">£1.60 <small>/ Piece*</small></span>
-          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Plastic%20Tile%20Leveller">Enquire Now</a>
-        </div>
-      </div>
-    </article>
-
-  </div>
-
-  <div class="no-results" id="noResults">No matching products found.</div>
-</section>
-
-<p class="price-note">
-  *Prices shown are approximate GBP conversions of the prices displayed on the reference catalogue, using an indicative exchange rate of ₹1 = £0.008438 on 23 December 2026. Prices, availability, minimum order quantities and delivery costs should be confirmed before purchase. Some products in the reference catalogue are listed as “Get Latest Price”.
-</p>
-
-<section class="callout">
-  <div class="callout-inner">
-    <div>
-      <h2>Quality Products for Every Project</h2>
-      <p>Contact Delmour Limited Ltd for product details and quotations.</p>
+      <a href="https://www.rajentersprises.com/#products" class="btn">
+        Explore Products
+      </a>
     </div>
-    <a href="mailto:info@delmourlimitedltd.com">Contact Us</a>
   </div>
 </section>
-
-</main>
-
-<footer id="contact">
-  <div class="footer-inner">
-    <div>
-      <h3>DELMOUR LIMITED LTD</h3>
-      <p>Construction materials, waterproofing products and specialist building solutions.</p>
-    </div>
-    <div>
-      <h3>Contact Information</h3>
-      <p>Email: <a href="mailto:info@delmourlimitedltd.com">info@delmourlimitedltd.com</a></p>
-      <p>Website: delmourlimitedltd.com</p>
-    </div>
-    <div>
-      <h3>Quick Links</h3>
-      <p><a href="#home">Home</a></p>
-      <p><a href="#categories">Shop by Category</a></p>
-      <p><a href="#products">Featured Products</a></p>
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>About DELMOURA TRADING LTD</h2>
+        <p>
+          DELMOURA TRADING LTD is a UK-based e-commerce
+          and dropshipping business specialising in consumer
+          and everyday-use products.
+        </p>
+        <p>
+          We source products from trusted suppliers and offer
+          them to customers through online marketplaces and
+          digital sales channels.
+        </p>
+        <p>
+          Our business focuses on reliable order fulfilment,
+          customer service, competitive pricing and convenient
+          online shopping.
+        </p>
+      </div>
+      <div class="about-visual">
+        <img class="about-photo"
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+          alt="Comfortable, well-organised modern home interior"
+          loading="lazy">
+        <div class="about-box">
+        <h3>Why Choose Us?</h3>
+        <ul>
+          <li>UK-based e-commerce business</li>
+          <li>Products sourced from trusted suppliers</li>
+          <li>Wide range of everyday consumer products</li>
+          <li>Online order fulfilment</li>
+          <li>Customer-focused service</li>
+          <li>Convenient online shopping</li>
+        </ul>
+        </div>
+      </div>
     </div>
   </div>
-  <div class="copyright">
-    © 2026 Delmour Limited Ltd. All Rights Reserved.
+</section>
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="contact-content">
+      <h2>Get in Touch</h2>
+      <p>
+        For business enquiries, customer support or general
+        information, please contact us.
+      </p>
+      <a
+        href="mailto:info@rajenterprises.com"
+        class="email">
+        info@rajenterprises.com
+      </a>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-content">
+    <div>
+      <div class="footer-company">
+        DELMOURA TRADING LTD
+      </div>
+      <div class="copyright">
+        © 2026 DELMOURA TRADING LTD. All rights reserved.
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.rajentersprises.com/#categories">Categories</a>
+      <a href="https://www.rajentersprises.com/#products">Products</a>
+      <a href="https://www.rajentersprises.com/#about">About</a>
+      <a href="https://www.rajentersprises.com/#contact">Contact</a>
+    </div>
   </div>
 </footer>
-
 <script>
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("open");
-}
-
-function searchProducts() {
-  const query = document.getElementById("productSearch").value.toLowerCase().trim();
-  const products = document.querySelectorAll(".product-card");
-  let visible = 0;
-
-  products.forEach(product => {
-    const text = (product.innerText + " " + product.dataset.search).toLowerCase();
-    const match = text.includes(query);
-    product.style.display = match ? "" : "none";
-    if (match) visible++;
-  });
-
-  document.getElementById("noResults").style.display = visible ? "none" : "block";
-}
-
-document.getElementById("productSearch").addEventListener("keydown", function(event) {
-  if (event.key === "Enter") searchProducts();
-});
+  let cartCount = 0;
+  function addToCart(productName) {
+    cartCount++;
+    alert(
+      productName +
+      " has been added to your cart.\n\n" +
+      "Demo cart items: " +
+      cartCount
+    );
+  }
 </script>
-
 </body>
 </html>
