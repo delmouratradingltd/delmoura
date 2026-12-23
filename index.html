@@ -4,275 +4,881 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delmour Limited Ltd | Building Materials & Waterproofing</title>
-<meta name="description" content="Explore waterproofing products, concrete admixtures, iron oxide, injection mortar, exterior paints and construction materials at Delmour Limited Ltd.">
+<title>Delmour Limited Ltd | Construction Products</title>
+<meta name="description" content="Shop waterproofing, concrete admixtures, iron oxide, injection mortar, exterior paints and construction products from Delmour Limited Ltd.">
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,Helvetica,sans-serif;color:#202124;background:#fff}
-a{text-decoration:none;color:inherit}
-header{height:75px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff}
-.logo{font-size:21px;font-weight:800;letter-spacing:1px;color:#171b2b}
-.logo span{color:#5145dc}
-nav{display:flex;gap:27px;font-size:13px;color:#444}
-nav a:hover{color:#5145dc}
-.hero{max-width:1100px;margin:35px auto 25px;padding:0 25px}
-.hero img{width:100%;height:260px;object-fit:cover;display:block}
-.hero h1{font-size:27px;margin-top:18px;color:#171b2b}
-.hero p{font-size:13px;color:#777;margin-top:8px;line-height:1.7}
-.section{max-width:1100px;margin:55px auto;padding:0 25px}
-.section-heading{text-align:center;margin-bottom:28px}
-.section-heading h2{font-size:23px;color:#171b2b}
-.section-heading p{font-size:12px;color:#888;margin-top:8px}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.category{border:1px solid #e5e5e5;border-radius:4px;padding:20px 10px;text-align:center;min-height:105px;transition:.2s}
-.category:hover{border-color:#5145dc;box-shadow:0 3px 12px #0000000c}
-.category .symbol{font-size:23px;margin-bottom:10px}
-.category h3{font-size:12px;color:#222}
-.category p{font-size:10px;color:#999;margin-top:6px}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.product{min-width:0}
-.product-image{height:190px;width:100%;object-fit:cover;display:block;background:#eee}
-.product-info{padding:12px 4px 5px}
-.product-category{font-size:9px;color:#888;text-transform:uppercase;letter-spacing:.5px}
-.product h3{font-size:14px;margin:7px 0;color:#222}
-.stars{color:#e7a52c;font-size:11px;letter-spacing:1px}
-.description{font-size:11px;color:#777;line-height:1.6;margin:8px 0}
-.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
-.price{font-size:14px;font-weight:bold;color:#222}
-.btn{background:#5145dc;color:white;border:0;border-radius:3px;padding:8px 12px;font-size:10px;cursor:pointer}
-.btn:hover{background:#352ab7}
-.all-products{text-align:center;margin-top:30px}
-footer{background:#111827;color:white;margin-top:65px;padding:32px 7%}
-.footer-inner{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:25px;align-items:center}
-footer h3{font-size:17px;margin-bottom:8px}
-footer p{font-size:11px;color:#b7bdc9;line-height:1.7}
-footer a{color:white}
-@media(max-width:650px){
- header{padding:0 5%;height:auto;min-height:65px;flex-wrap:wrap;gap:10px;padding-top:12px;padding-bottom:12px}
- nav{gap:13px;font-size:11px;flex-wrap:wrap}
- .hero img{height:170px}
- .categories{grid-template-columns:repeat(2,1fr)}
- .products{grid-template-columns:1fr}
- .product-image{height:180px}
- .footer-inner{display:block}
- .footer-inner>div+div{margin-top:20px}
+:root {
+  --blue: #5145dc;
+  --navy: #111827;
+  --text: #242424;
+  --muted: #777;
+  --border: #e8e8e8;
+  --white: #fff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+
+.topbar {
+  height: 35px;
+  padding: 0 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  color: #666;
+  font-size: 11px;
+}
+.topbar a:hover { color: var(--blue); }
+
+header {
+  height: 76px;
+  padding: 0 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: .7px;
+  color: var(--navy);
+}
+.brand span { color: var(--blue); }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+}
+nav a:hover { color: var(--blue); }
+.menu-button {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.search-area {
+  max-width: 1120px;
+  margin: 22px auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 8px;
+}
+.search-area input {
+  flex: 1;
+  min-width: 0;
+  height: 39px;
+  border: 1px solid #ddd;
+  padding: 0 13px;
+  outline: none;
+}
+.search-area input:focus { border-color: var(--blue); }
+.search-area button,
+.blue-button {
+  background: var(--blue);
+  color: white;
+  border: 0;
+  border-radius: 3px;
+  padding: 0 18px;
+  height: 39px;
+  cursor: pointer;
+  font-size: 11px;
+}
+.search-area button:hover,
+.blue-button:hover { background: #3930b8; }
+
+.hero {
+  max-width: 1120px;
+  padding: 0 24px;
+  margin: 25px auto 48px;
+}
+.hero-image {
+  height: 245px;
+  width: 100%;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg,rgba(10,17,34,.65),rgba(10,17,34,.08)),
+    url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=85") center/cover;
+  display: flex;
+  align-items: center;
+  padding: 35px;
+}
+.hero-copy { color: white; max-width: 500px; }
+.hero-copy h1 {
+  font-size: 29px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+.hero-copy p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+.hero-copy a {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 11px 17px;
+  font-size: 11px;
+  border-radius: 3px;
+}
+
+.section {
+  max-width: 1120px;
+  margin: 0 auto 58px;
+  padding: 0 24px;
+}
+.section-heading {
+  text-align: center;
+  margin-bottom: 27px;
+}
+.section-heading h2 {
+  font-size: 22px;
+  margin: 0 0 9px;
+  color: #171717;
+}
+.section-heading p {
+  font-size: 11px;
+  color: #888;
+  margin: 0;
+}
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+}
+.category-card {
+  min-height: 105px;
+  padding: 18px 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  text-align: center;
+  transition: border .2s, box-shadow .2s;
+}
+.category-card:hover {
+  border-color: var(--blue);
+  box-shadow: 0 3px 12px rgba(0,0,0,.06);
+}
+.category-icon {
+  height: 29px;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+.category-card h3 {
+  font-size: 12px;
+  margin: 0 0 6px;
+}
+.category-card p {
+  font-size: 10px;
+  color: #999;
+  margin: 0;
+}
+
+.product-section { margin-top: 55px; }
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 25px 20px;
+}
+.product-card { min-width: 0; }
+.product-photo {
+  height: 185px;
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  background: #eee;
+}
+.product-details { padding: 10px 4px 3px; }
+.product-category {
+  color: #888;
+  text-transform: uppercase;
+  font-size: 9px;
+  letter-spacing: .6px;
+}
+.product-name {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 7px 0;
+}
+.product-rating {
+  color: #e3a42b;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+.product-description {
+  color: #777;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 8px 0;
+  min-height: 17px;
+}
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 11px;
+}
+.product-price {
+  font-weight: 700;
+  font-size: 14px;
+}
+.product-price small {
+  font-size: 10px;
+  font-weight: 400;
+  color: #888;
+}
+.enquire {
+  background: var(--blue);
+  color: white;
+  border: 0;
+  border-radius: 3px;
+  padding: 8px 12px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.enquire:hover { background: #3930b8; }
+
+.price-note {
+  max-width: 1120px;
+  margin: -30px auto 45px;
+  padding: 0 24px;
+  font-size: 10px;
+  color: #999;
+  line-height: 1.6;
+}
+
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  font-size: 13px;
+}
+
+.callout {
+  background: var(--navy);
+  color: white;
+  padding: 29px 6%;
+}
+.callout-inner {
+  max-width: 1120px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.callout h2 { font-size: 18px; margin: 0 0 8px; }
+.callout p { font-size: 11px; color: #b9bfcc; margin: 0; }
+.callout a {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 3px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+footer {
+  background: var(--navy);
+  border-top: 1px solid #303849;
+  color: white;
+  padding: 28px 6%;
+}
+.footer-inner {
+  max-width: 1120px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+footer h3 { font-size: 14px; margin: 0 0 10px; }
+footer p, footer a {
+  color: #b9bfcc;
+  font-size: 11px;
+  line-height: 1.8;
+}
+footer a:hover { color: white; }
+.copyright {
+  max-width: 1120px;
+  margin: 20px auto 0;
+  padding-top: 15px;
+  border-top: 1px solid #303849;
+  color: #929aaa;
+  font-size: 10px;
+}
+
+@media(max-width:700px) {
+  header { height: auto; min-height: 67px; flex-wrap: wrap; }
+  .menu-button { display: block; }
+  nav {
+    display: none;
+    width: 100%;
+    padding: 12px 0 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  nav.open { display: flex; }
+  .hero-image { height: 200px; padding: 22px; }
+  .hero-copy h1 { font-size: 23px; }
+  .category-grid { grid-template-columns: repeat(2,1fr); }
+  .product-grid { grid-template-columns: 1fr; }
+  .product-photo { height: 190px; }
+  .callout-inner, .footer-inner { flex-direction: column; align-items: flex-start; }
 }
 </style>
 </head>
+
 <body>
 
+<div class="topbar">
+  <span>Welcome to Delmour Limited Ltd</span>
+  <a href="mailto:info@delmourlimitedltd.com">info@delmourlimitedltd.com</a>
+</div>
+
 <header>
-  <a class="logo" href="#">DELMOUR <span>LIMITED LTD</span></a>
-  <nav>
+  <a class="brand" href="#home">DELMOUR <span>LIMITED LTD</span></a>
+  <button class="menu-button" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+  <nav id="navigation">
     <a href="#home">Home</a>
     <a href="#categories">Categories</a>
     <a href="#products">Products</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact">Contact Us</a>
   </nav>
 </header>
 
+<div class="search-area">
+  <input id="productSearch" type="search" placeholder="Search Products..." aria-label="Search products">
+  <button onclick="searchProducts()">Search</button>
+</div>
+
 <main id="home">
+
 <section class="hero">
-  <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Modern building interior">
-  <h1>Quality Products for Every Project</h1>
-  <p>Discover construction materials, waterproofing solutions and specialist products from Delmour Limited Ltd.</p>
+  <div class="hero-image">
+    <div class="hero-copy">
+      <h1>Quality Construction Products</h1>
+      <p>Discover waterproofing solutions, construction chemicals, coatings and specialist building materials.</p>
+      <a href="#products">Explore Products</a>
+    </div>
+  </div>
 </section>
 
 <section class="section" id="categories">
   <div class="section-heading">
     <h2>Shop by Category</h2>
-    <p>Explore our range of quality construction and waterproofing products.</p>
+    <p>Explore our range of construction products and specialist materials.</p>
   </div>
-  <div class="categories">
-    <a class="category" href="#waterproofing">
-      <div class="symbol">🏠</div>
+
+  <div class="category-grid">
+    <a class="category-card" href="#water-proofing">
+      <div class="category-icon">🏠</div>
       <h3>Water Proofing</h3>
-      <p>Waterproofing solutions</p>
+      <p>15 products listed</p>
     </a>
-    <a class="category" href="#admixture">
-      <div class="symbol">🧱</div>
+    <a class="category-card" href="#concrete-admixture">
+      <div class="category-icon">🧱</div>
       <h3>Concrete Admixture</h3>
-      <p>Concrete additives</p>
+      <p>7 products listed</p>
     </a>
-    <a class="category" href="#ironoxide">
-      <div class="symbol">🎨</div>
+    <a class="category-card" href="#iron-oxide">
+      <div class="category-icon">🎨</div>
       <h3>Iron Oxide</h3>
-      <p>Colour pigments</p>
+      <p>7 products listed</p>
     </a>
-    <a class="category" href="#injection">
-      <div class="symbol">🛠️</div>
+    <a class="category-card" href="#injection-mortar">
+      <div class="category-icon">🛠️</div>
       <h3>Injection Mortar</h3>
-      <p>Repair materials</p>
+      <p>6 products listed</p>
     </a>
-    <a class="category" href="#exterior">
-      <div class="symbol">🏢</div>
+    <a class="category-card" href="#exterior-paints">
+      <div class="category-icon">🏢</div>
       <h3>Exterior Paints</h3>
-      <p>Exterior coatings</p>
+      <p>5 products listed</p>
     </a>
-    <a class="category" href="#bituminous">
-      <div class="symbol">🛢️</div>
+    <a class="category-card" href="#bituminous-coating">
+      <div class="category-icon">🛢️</div>
       <h3>Bituminous Coating</h3>
-      <p>Protective coatings</p>
+      <p>4 products listed</p>
     </a>
-    <a class="category" href="#drfixit">
-      <div class="symbol">💧</div>
-      <h3>Dr Fixit Chemicals</h3>
-      <p>Waterproofing chemicals</p>
+    <a class="category-card" href="#dr-fixit">
+      <div class="category-icon">💧</div>
+      <h3>Dr Fixit Waterproofing Chemicals</h3>
+      <p>3 products listed</p>
     </a>
-    <a class="category" href="#tiles">
-      <div class="symbol">◫</div>
+    <a class="category-card" href="#tile-spacer">
+      <div class="category-icon">◫</div>
       <h3>Tile Spacer</h3>
-      <p>Tiling accessories</p>
+      <p>3 products listed</p>
     </a>
   </div>
 </section>
 
-<section class="section" id="products">
+<section class="section product-section" id="products">
   <div class="section-heading">
     <h2>Featured Products</h2>
-    <p>Discover selected products from our construction materials catalogue.</p>
+    <p>Browse selected products from our construction materials catalogue.</p>
   </div>
 
-  <div class="products">
+  <div class="product-grid" id="productGrid">
 
-    <article class="product" id="waterproofing">
-      <img class="product-image" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85" alt="Waterproofing construction work">
-      <div class="product-info">
+    <!-- WATER PROOFING -->
+    <article class="product-card" id="water-proofing" data-search="water proofing app membrane">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="APP waterproofing membrane">
+      <div class="product-details">
         <div class="product-category">Water Proofing</div>
-        <h3>APP Water Proofing Membrane</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Waterproofing membrane for construction and building protection.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=APP%20Water%20Proofing%20Membrane">Enquire Now</a></div>
+        <h3 class="product-name">APP Water Proofing Membrane</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Brand: Tiki · Roof waterproofing · 1 mtr x 10 mtr roll.</p>
+        <div class="product-bottom">
+          <span class="product-price">£15.19 <small>/ sq ft*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=APP%20Water%20Proofing%20Membrane">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product">
-      <img class="product-image" src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=1000&q=85" alt="Construction materials">
-      <div class="product-info">
+    <article class="product-card" data-search="water proofing crystalline compound fosroc">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1100&q=85" alt="Crystalline waterproofing compound">
+      <div class="product-details">
         <div class="product-category">Water Proofing</div>
-        <h3>Tapecrete Waterproof Coating Chemical</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Waterproof coating chemical for building applications.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Tapecrete%20Waterproof%20Coating">Enquire Now</a></div>
+        <h3 class="product-name">Crystalline Waterproofing Compound</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Brand: Fosroc · Powder form · 15 Kg packaging.</p>
+        <div class="product-bottom">
+          <span class="product-price">£0.76 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Crystalline%20Waterproofing%20Compound">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product">
-      <img class="product-image" src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1000&q=85" alt="Building construction">
-      <div class="product-info">
+    <article class="product-card" data-search="fosroc brushbond rfx waterproofing">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1100&q=85" alt="Fosroc Brushbond RFX">
+      <div class="product-details">
         <div class="product-category">Water Proofing</div>
-        <h3>Crystalline Waterproofing Compound</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Crystalline waterproofing compound for construction use.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Crystalline%20Waterproofing%20Compound">Enquire Now</a></div>
+        <h3 class="product-name">Fosroc Brushbond RFX</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Elastomeric cementitious coating for waterproofing.</p>
+        <div class="product-bottom">
+          <span class="product-price">£19.41 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Brushbond%20RFX">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product">
-      <img class="product-image" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" alt="Modern building exterior">
-      <div class="product-info">
+    <article class="product-card" data-search="starproof bituminous elastomeric liquid membrane">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85" alt="Starproof bituminous liquid membrane">
+      <div class="product-details">
         <div class="product-category">Water Proofing</div>
-        <h3>Dr Fixit Zycosil Plus</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Waterproofing chemical for building protection.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20Zycosil%20Plus">Enquire Now</a></div>
+        <h3 class="product-name">STARPROOF Bituminous Elastomeric Liquid Membrane</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Liquid bituminous elastomeric waterproofing membrane.</p>
+        <div class="product-bottom">
+          <span class="product-price">£2.70 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=STARPROOF%20Liquid%20Membrane">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="admixture">
-      <img class="product-image" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=85" alt="Concrete and construction">
-      <div class="product-info">
+    <article class="product-card" data-search="waterproofing applicator service">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Waterproofing applicator service">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Waterproofing Applicator Service</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Roof waterproofing service. Labour and material included in listing.</p>
+        <div class="product-bottom">
+          <span class="product-price">£0.21 <small>/ sq ft*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Waterproofing%20Applicator%20Service">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="tapecrete waterproof coating chemical cico">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1100&q=85" alt="Tapecrete waterproof coating">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Tapecrete Waterproof Coating Chemical</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Brand: Cico · Acrylic polymer · Roof application.</p>
+        <div class="product-bottom">
+          <span class="product-price">£29.53 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Tapecrete%20Waterproof%20Coating">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="dr fixit zycosil plus waterproofing">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=85" alt="Dr Fixit Zycosil Plus">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Dr Fixit Zycosil Plus</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Reactive organosilane-based waterproofing agent.</p>
+        <div class="product-bottom">
+          <span class="product-price">£19.41 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20Zycosil%20Plus">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="dr fixit 301 pidicrete urp">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1100&q=85" alt="Dr Fixit 301 Pidicrete URP">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Dr Fixit 301 PIDICRETE URP</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Polymer-based waterproofing and concrete repair product.</p>
+        <div class="product-bottom">
+          <span class="product-price">£40.50 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20301%20PIDICRETE%20URP">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="water based elastomeric damproof">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Water based elastomeric damproof">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Water Based Elastomeric Damproof</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Water-based exterior waterproofing compound.</p>
+        <div class="product-bottom">
+          <span class="product-price">£1.69 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Water%20Based%20Elastomeric%20Damproof">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="fosroc conplast wl xtra">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=1100&q=85" alt="Fosroc Conplast WL Xtra">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Fosroc Conplast WL Xtra</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Liquid concrete and mortar waterproofing admixture.</p>
+        <div class="product-bottom">
+          <span class="product-price">£0.72 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Conplast%20WL%20Xtra">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="silicone repellent water dr fixit">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Silicone repellent water">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">Silicone Repellent Water</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Water repellent treatment for exterior brick and stone.</p>
+        <div class="product-bottom">
+          <span class="product-price">£2.70 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Silicone%20Repellent%20Water">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="starproof resin based waterproof coating">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="Starproof resin waterproof coating">
+      <div class="product-details">
+        <div class="product-category">Water Proofing</div>
+        <h3 class="product-name">STARPROOF Resin Based Waterproof Coating</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Flexible synthetic resin-based waterproof coating.</p>
+        <div class="product-bottom">
+          <span class="product-price">£2.53 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=STARPROOF%20Resin%20Coating">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- CONCRETE ADMIXTURE -->
+    <article class="product-card" id="concrete-admixture" data-search="fosroc shuttering oil">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85" alt="Fosroc shuttering oil">
+      <div class="product-details">
         <div class="product-category">Concrete Admixture</div>
-        <h3>Concrete Admixture Products</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Explore our concrete admixture product range.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Concrete%20Admixture">Enquire Now</a></div>
+        <h3 class="product-name">Fosroc Shuttering Oil</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Water-based formwork release agent. Fosroc brand.</p>
+        <div class="product-bottom">
+          <span class="product-price">£1.69 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Shuttering%20Oil">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="ironoxide">
-      <img class="product-image" src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1000&q=85" alt="Colour pigments">
-      <div class="product-info">
+    <article class="product-card" data-search="fosroc cebex 100">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1100&q=85" alt="Fosroc Cebex 100">
+      <div class="product-details">
+        <div class="product-category">Concrete Admixture</div>
+        <h3 class="product-name">Fosroc Cebex 100</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Powder admixture for grout strength and stability.</p>
+        <div class="product-bottom">
+          <span class="product-price">£0.51 <small>/ Pack*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fosroc%20Cebex%20100">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- IRON OXIDE -->
+    <article class="product-card" id="iron-oxide" data-search="tata red excel synthetic oxide">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1100&q=85" alt="Tata Red Excel Synthetic Oxide">
+      <div class="product-details">
         <div class="product-category">Iron Oxide</div>
-        <h3>Iron Oxide Colour Pigments</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Iron oxide pigment products for construction applications.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Iron%20Oxide">Enquire Now</a></div>
+        <h3 class="product-name">Tata Red Excel Synthetic Oxide</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Red construction-grade powder pigment. 25 Kg packaging.</p>
+        <div class="product-bottom">
+          <span class="product-price">£29.53 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Tata%20Red%20Excel%20Synthetic%20Oxide">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="injection">
-      <img class="product-image" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85" alt="Construction project">
-      <div class="product-info">
+    <article class="product-card" data-search="tata pigment synthetic red oxide">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1501472312651-726afe119ff1?auto=format&fit=crop&w=1100&q=85" alt="Tata Pigment Synthetic Red Oxide">
+      <div class="product-details">
+        <div class="product-category">Iron Oxide</div>
+        <h3 class="product-name">Tata Pigment Synthetic Red Oxide</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Technical-grade red powder pigment. 25 Kg packaging.</p>
+        <div class="product-bottom">
+          <span class="product-price">£1.10 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Tata%20Pigment%20Red%20Oxide">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- INJECTION MORTAR -->
+    <article class="product-card" id="injection-mortar" data-search="epoxy fischer 360">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1100&q=85" alt="Epoxy Fischer 360">
+      <div class="product-details">
         <div class="product-category">Injection Mortar</div>
-        <h3>Injection Mortar Products</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Specialist mortar products for construction and repair.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Injection%20Mortar">Enquire Now</a></div>
+        <h3 class="product-name">Epoxy Fischer 360</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Epoxy injection mortar for construction anchoring.</p>
+        <div class="product-bottom">
+          <span class="product-price">£8.27 <small>/ Piece*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Epoxy%20Fischer%20360">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="exterior">
-      <img class="product-image" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Painted building exterior">
-      <div class="product-info">
+    <article class="product-card" data-search="pvc injection grouting nozzle">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1100&q=85" alt="PVC injection grouting nozzle">
+      <div class="product-details">
+        <div class="product-category">Injection Mortar</div>
+        <h3 class="product-name">PVC Injection Grouting Nozzle</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">PVC industrial nozzle. 4 inch length.</p>
+        <div class="product-bottom">
+          <span class="product-price">£0.42 <small>/ Piece*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=PVC%20Injection%20Grouting%20Nozzle">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="fischer injection mortar fis v 360">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1513467655676-561b7d489a88?auto=format&fit=crop&w=1100&q=85" alt="Fischer Injection Mortar Fis V 360">
+      <div class="product-details">
+        <div class="product-category">Injection Mortar</div>
+        <h3 class="product-name">Fischer Injection Mortar Fis V 360</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">High-strength chemical injection mortar for construction.</p>
+        <div class="product-bottom">
+          <span class="product-price">£8.10 <small>/ Piece*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Fischer%20Injection%20Mortar%20Fis%20V%20360">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- EXTERIOR PAINTS -->
+    <article class="product-card" id="exterior-paints" data-search="gloss oil based snowcem unigloss">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="Gloss Oil Based Snowcem Unigloss">
+      <div class="product-details">
         <div class="product-category">Exterior Paints</div>
-        <h3>Exterior Paint Products</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Exterior paint products for building surfaces.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Exterior%20Paints">Enquire Now</a></div>
+        <h3 class="product-name">Gloss Oil Based Snowcem Unigloss</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Gloss finish wall paint. Snowcem brand.</p>
+        <div class="product-bottom">
+          <span class="product-price">£4.22 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Snowcem%20Unigloss">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="bituminous">
-      <img class="product-image" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=85" alt="Construction coating work">
-      <div class="product-info">
+    <article class="product-card" data-search="epoxy metal primer">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1100&q=85" alt="Epoxy Metal Primer">
+      <div class="product-details">
+        <div class="product-category">Exterior Paints</div>
+        <h3 class="product-name">Epoxy Metal Primer</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Industrial-grade metal primer with anti-corrosive protection.</p>
+        <div class="product-bottom">
+          <span class="product-price">£3.80 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Epoxy%20Metal%20Primer">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card" data-search="zinc chromate yellow primer">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1560439514-4e9645039924?auto=format&fit=crop&w=1100&q=85" alt="Zinc Chromate Yellow Primer">
+      <div class="product-details">
+        <div class="product-category">Exterior Paints</div>
+        <h3 class="product-name">Zinc Chromate Yellow Primer</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Industrial liquid anti-corrosion primer.</p>
+        <div class="product-bottom">
+          <span class="product-price">£1.01 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Zinc%20Chromate%20Yellow%20Primer">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- BITUMINOUS COATING -->
+    <article class="product-card" id="bituminous-coating" data-search="shalitex primer bitumen primer">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85" alt="ShaliTex Primer">
+      <div class="product-details">
         <div class="product-category">Bituminous Coating</div>
-        <h3>Bituminous Coating Products</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Protective bituminous coating solutions.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Bituminous%20Coating">Enquire Now</a></div>
+        <h3 class="product-name">ShaliTex Primer (Bitumen Primer)</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Solvent-based bituminous primer for surface preparation.</p>
+        <div class="product-bottom">
+          <span class="product-price">£32.51 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=ShaliTex%20Primer">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="drfixit">
-      <img class="product-image" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=85" alt="Building waterproofing">
-      <div class="product-info">
+    <article class="product-card" data-search="waterproofing bitumen primer">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="Waterproofing Bitumen Primer">
+      <div class="product-details">
+        <div class="product-category">Bituminous Coating</div>
+        <h3 class="product-name">Waterproofing Bitumen Primer</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Water-based primer for bitumen roofing and waterproofing.</p>
+        <div class="product-bottom">
+          <span class="product-price">£0.84 <small>/ Kg*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Waterproofing%20Bitumen%20Primer">Enquire Now</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- DR FIXIT -->
+    <article class="product-card" id="dr-fixit" data-search="dr fixit waterproofing chemicals">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=85" alt="Dr Fixit Waterproofing Chemicals">
+      <div class="product-details">
         <div class="product-category">Dr Fixit Waterproofing Chemicals</div>
-        <h3>Dr Fixit Waterproofing Products</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Dr Fixit range of waterproofing chemicals.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20Products">Enquire Now</a></div>
+        <h3 class="product-name">Dr Fixit Waterproofing Chemicals</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">SBR latex-based liquid waterproofing and bonding agent.</p>
+        <div class="product-bottom">
+          <span class="product-price">£1.86 <small>/ Litre*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Dr%20Fixit%20Waterproofing%20Chemicals">Enquire Now</a>
+        </div>
       </div>
     </article>
 
-    <article class="product" id="tiles">
-      <img class="product-image" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=85" alt="Interior tile flooring">
-      <div class="product-info">
+    <!-- TILE SPACER -->
+    <article class="product-card" id="tile-spacer" data-search="plastic tile leveller">
+      <img class="product-photo" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1100&q=85" alt="Plastic Tile Leveller">
+      <div class="product-details">
         <div class="product-category">Tile Spacer</div>
-        <h3>Tile Spacer Products</h3>
-        <div class="stars">★★★★★</div>
-        <p class="description">Accessories for tile installation and spacing.</p>
-        <div class="price-row"><span class="price">£ Price on request</span><a class="btn" href="mailto:info@delmourlimitedltd.com?subject=Tile%20Spacer">Enquire Now</a></div>
+        <h3 class="product-name">Plastic Tile Leveller</h3>
+        <div class="product-rating">★★★★★</div>
+        <p class="product-description">Tile levelling accessories. 3mm and 5mm sizes.</p>
+        <div class="product-bottom">
+          <span class="product-price">£1.60 <small>/ Piece*</small></span>
+          <a class="enquire" href="mailto:info@delmourlimitedltd.com?subject=Plastic%20Tile%20Leveller">Enquire Now</a>
+        </div>
       </div>
     </article>
 
+  </div>
+
+  <div class="no-results" id="noResults">No matching products found.</div>
+</section>
+
+<p class="price-note">
+  *Prices shown are approximate GBP conversions of the prices displayed on the reference catalogue, using an indicative exchange rate of ₹1 = £0.008438 on 23 December 2026. Prices, availability, minimum order quantities and delivery costs should be confirmed before purchase. Some products in the reference catalogue are listed as “Get Latest Price”.
+</p>
+
+<section class="callout">
+  <div class="callout-inner">
+    <div>
+      <h2>Quality Products for Every Project</h2>
+      <p>Contact Delmour Limited Ltd for product details and quotations.</p>
+    </div>
+    <a href="mailto:info@delmourlimitedltd.com">Contact Us</a>
   </div>
 </section>
+
 </main>
 
 <footer id="contact">
   <div class="footer-inner">
     <div>
-      <h3>Quality Products for Everyday Life</h3>
-      <p>Delmour Limited Ltd — construction materials and specialist product solutions.</p>
+      <h3>DELMOUR LIMITED LTD</h3>
+      <p>Construction materials, waterproofing products and specialist building solutions.</p>
     </div>
     <div>
-      <p><strong>Contact Us</strong></p>
+      <h3>Contact Information</h3>
       <p>Email: <a href="mailto:info@delmourlimitedltd.com">info@delmourlimitedltd.com</a></p>
       <p>Website: delmourlimitedltd.com</p>
     </div>
+    <div>
+      <h3>Quick Links</h3>
+      <p><a href="#home">Home</a></p>
+      <p><a href="#categories">Shop by Category</a></p>
+      <p><a href="#products">Featured Products</a></p>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 Delmour Limited Ltd. All Rights Reserved.
   </div>
 </footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("open");
+}
+
+function searchProducts() {
+  const query = document.getElementById("productSearch").value.toLowerCase().trim();
+  const products = document.querySelectorAll(".product-card");
+  let visible = 0;
+
+  products.forEach(product => {
+    const text = (product.innerText + " " + product.dataset.search).toLowerCase();
+    const match = text.includes(query);
+    product.style.display = match ? "" : "none";
+    if (match) visible++;
+  });
+
+  document.getElementById("noResults").style.display = visible ? "none" : "block";
+}
+
+document.getElementById("productSearch").addEventListener("keydown", function(event) {
+  if (event.key === "Enter") searchProducts();
+});
+</script>
 
 </body>
 </html>
