@@ -4,1160 +4,483 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="DELMOUR LIMITED LTD - Quality industrial products, equipment and professional supply solutions. Explore our extensive product catalogue.">
-<meta name="keywords" content="Delmour Limited, industrial products, pumps, motors, valves, equipment, industrial supplies">
-<meta name="author" content="DELMOUR LIMITED LTD">
-<title>DELMOUR LIMITED LTD | Industrial Products & Solutions</title>
-
+<title>DELMOUR LIMITED LTD | Product Catalogue</title>
+<meta name="description" content="DELMOUR LIMITED LTD - Waterproofing chemicals, concrete admixtures, iron oxide, injection mortar, exterior paints and construction materials.">
 <style>
 :root {
-    --primary: #173d65;
-    --secondary: #2169a3;
-    --accent: #e6a83d;
-    --dark: #172638;
-    --light: #f5f7fa;
-    --white: #ffffff;
-    --text: #4b5563;
-    --border: #e5e9ef;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--dark);
-    background: var(--white);
-    line-height: 1.6;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 0 22px;
-}
-
-/* TOP BAR */
-
-.topbar {
-    background: var(--dark);
-    color: white;
-    padding: 9px 0;
-    font-size: 12px;
-}
-
-.topbar .container {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-/* HEADER */
-
-header {
-    background: white;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 2px 12px rgba(0,0,0,.07);
-}
-
-.navbar {
-    min-height: 82px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: 800;
-    color: var(--primary);
-    letter-spacing: 1px;
-    line-height: 1.2;
-}
-
-.logo small {
-    display: block;
-    font-size: 10px;
-    letter-spacing: 4px;
-    color: var(--accent);
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 27px;
-    list-style: none;
-}
-
-.nav-links a {
-    font-size: 13px;
-    font-weight: 600;
-    transition: .2s;
-}
-
-.nav-links a:hover {
-    color: var(--secondary);
-}
-
-.nav-contact {
-    background: var(--primary);
-    color: white !important;
-    padding: 12px 20px;
-    border-radius: 3px;
-}
-
-.menu-toggle {
-    display: none;
-    font-size: 27px;
-    border: 0;
-    background: none;
-    cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-    min-height: 510px;
-    display: flex;
-    align-items: center;
-    background:
-    linear-gradient(90deg, rgba(12,34,57,.96), rgba(12,34,57,.72)),
-    url("https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1800&q=85") center/cover;
-    color: white;
-}
-
-.hero-content {
-    max-width: 680px;
-    padding: 80px 0;
-}
-
-.hero-label {
-    color: var(--accent);
-    text-transform: uppercase;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 3px;
-}
-
-.hero h1 {
-    font-size: clamp(36px, 5vw, 58px);
-    line-height: 1.13;
-    margin: 20px 0;
-    font-weight: 800;
-}
-
-.hero p {
-    color: #dce5ef;
-    font-size: 16px;
-    max-width: 550px;
-    margin-bottom: 30px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 14px 25px;
-    background: var(--accent);
-    color: var(--dark);
-    font-size: 13px;
-    font-weight: 700;
-    border-radius: 3px;
-    transition: .25s;
-    border: none;
-    cursor: pointer;
-}
-
-.btn:hover {
-    background: white;
-    transform: translateY(-2px);
-}
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid white;
-    color: white;
-    margin-left: 10px;
-}
-
-.btn-outline:hover {
-    color: var(--dark);
-}
-
-/* FEATURES */
-
-.features {
-    background: var(--primary);
-    color: white;
-    padding: 26px 0;
-}
-
-.feature-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 20px;
-}
-
-.feature {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-}
-
-.feature-icon {
-    font-size: 27px;
-    color: var(--accent);
-}
-
-.feature strong {
-    display: block;
-    font-size: 13px;
-}
-
-.feature small {
-    color: #cbd8e6;
-    font-size: 11px;
-}
-
-/* SECTION HEADINGS */
-
-.section {
-    padding: 85px 0;
-}
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.section-heading span {
-    color: var(--secondary);
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-.section-heading h2 {
-    font-size: 33px;
-    margin: 10px 0;
-}
-
-.section-heading p {
-    color: var(--text);
-    font-size: 14px;
-}
-
-/* CATEGORIES */
-
-.category-grid {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 20px;
-}
-
-.category-card {
-    background: white;
-    border: 1px solid var(--border);
-    padding: 30px 20px;
-    text-align: center;
-    transition: .3s;
-    border-radius: 4px;
-}
-
-.category-card:hover {
-    border-color: var(--secondary);
-    box-shadow: 0 10px 30px rgba(0,0,0,.07);
-    transform: translateY(-5px);
-}
-
-.category-icon {
-    font-size: 36px;
-    margin-bottom: 12px;
-}
-
-.category-card h3 {
-    font-size: 16px;
-    margin-bottom: 7px;
-}
-
-.category-card p {
-    color: var(--text);
-    font-size: 12px;
-}
-
-/* ABOUT */
-
-.about {
-    background: var(--light);
-}
-
-.about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-}
-
-.about-image img {
-    width: 100%;
-    height: 380px;
-    object-fit: cover;
-    border-radius: 4px;
-}
-
-.about-content span {
-    color: var(--secondary);
-    letter-spacing: 3px;
-    font-weight: bold;
-    font-size: 11px;
-}
-
-.about-content h2 {
-    font-size: 34px;
-    line-height: 1.2;
-    margin: 15px 0;
-}
-
-.about-content p {
-    color: var(--text);
-    font-size: 14px;
-    margin-bottom: 17px;
-}
-
-.about-list {
-    list-style: none;
-    margin: 20px 0;
-}
-
-.about-list li {
-    margin: 10px 0;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.about-list li::before {
-    content: "✓";
-    color: var(--secondary);
-    font-weight: bold;
-    margin-right: 10px;
-}
-
-/* PRODUCTS */
-
-.products {
-    background: white;
-}
-
-.product-tools {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    margin-bottom: 30px;
-    flex-wrap: wrap;
-}
-
-.search-box {
-    padding: 13px 16px;
-    border: 1px solid var(--border);
-    border-radius: 3px;
-    width: 280px;
-    outline: none;
-}
-
-.search-box:focus {
-    border-color: var(--secondary);
-}
-
-.filter-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.filter-btn {
-    border: 1px solid var(--border);
-    background: white;
-    padding: 10px 15px;
-    cursor: pointer;
-    font-size: 11px;
-    font-weight: bold;
-    border-radius: 3px;
-}
-
-.filter-btn.active,
-.filter-btn:hover {
-    background: var(--primary);
-    color: white;
-}
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 25px;
-}
-
-.product-card {
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    overflow: hidden;
-    transition: .3s;
-    background: white;
-}
-
-.product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0,0,0,.08);
-}
-
-.product-image {
-    height: 220px;
-    background: #f3f5f8;
-    overflow: hidden;
-}
-
-.product-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: .4s;
-}
-
-.product-card:hover .product-image img {
-    transform: scale(1.06);
-}
-
-.product-info {
-    padding: 20px;
-}
-
-.product-category {
-    color: var(--secondary);
-    font-size: 10px;
-    text-transform: uppercase;
-    font-weight: bold;
-    letter-spacing: 1px;
-}
-
-.product-info h3 {
-    font-size: 17px;
-    margin: 8px 0;
-}
-
-.product-info p {
-    color: var(--text);
-    font-size: 12px;
-    min-height: 40px;
-}
-
-.product-action {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-top: 1px solid var(--border);
-    padding-top: 15px;
-    margin-top: 15px;
-}
-
-.product-action a {
-    font-size: 12px;
-    font-weight: bold;
-    color: var(--secondary);
-}
-
-.no-products {
-    display: none;
-    text-align: center;
-    padding: 35px;
-    color: var(--text);
-}
-
-/* CTA */
-
-.cta {
-    background: var(--primary);
-    color: white;
-    padding: 65px 0;
-    text-align: center;
-}
-
-.cta h2 {
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.cta p {
-    color: #d5e0eb;
-    margin-bottom: 25px;
-    font-size: 14px;
-}
-
-/* CONTACT */
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    gap: 45px;
-}
-
-.contact-details h3 {
-    font-size: 23px;
-    margin-bottom: 15px;
-}
-
-.contact-details p {
-    color: var(--text);
-    font-size: 14px;
-    margin-bottom: 25px;
-}
-
-.contact-item {
-    margin: 22px 0;
-    display: flex;
-    gap: 15px;
-}
-
-.contact-item strong {
-    display: block;
-    font-size: 13px;
-}
-
-.contact-item small {
-    color: var(--text);
-    font-size: 13px;
-}
-
-.contact-form {
-    background: var(--light);
-    padding: 30px;
-    border-radius: 4px;
-}
-
-.contact-form h3 {
-    margin-bottom: 20px;
-}
-
-.contact-form input,
-.contact-form textarea,
-.contact-form select {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 15px;
-    border: 1px solid var(--border);
-    background: white;
-    outline: none;
-    font-family: inherit;
-}
-
-.contact-form textarea {
-    height: 120px;
-    resize: vertical;
-}
-
-/* FOOTER */
-
-footer {
-    background: #101e2d;
-    color: white;
-    padding: 55px 0 20px;
-}
-
-.footer-grid {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 40px;
-    margin-bottom: 40px;
-}
-
-footer h3 {
-    font-size: 19px;
-    margin-bottom: 15px;
-}
-
-footer p,
-footer a {
-    font-size: 12px;
-    color: #b9c5d1;
-}
-
-footer a {
-    display: block;
-    margin: 9px 0;
-}
-
-footer a:hover {
-    color: var(--accent);
-}
-
-.copyright {
-    border-top: 1px solid #334252;
-    padding-top: 20px;
-    text-align: center;
-    color: #aab7c5;
-    font-size: 11px;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:900px) {
-    .nav-links {
-        gap: 14px;
-    }
-    .category-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-    .product-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-    .feature-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-}
-
-@media(max-width:700px) {
-    .topbar .container {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 82px;
-        left: 0;
-        width: 100%;
-        background: white;
-        flex-direction: column;
-        padding: 25px;
-        box-shadow: 0 8px 15px rgba(0,0,0,.1);
-    }
-
-    .nav-links.show {
-        display: flex;
-    }
-
-    .navbar {
-        min-height: 75px;
-    }
-
-    .hero {
-        min-height: 450px;
-    }
-
-    .hero-content {
-        padding: 65px 0;
-    }
-
-    .about-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .about-image img {
-        height: 280px;
-    }
-
-    .product-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section {
-        padding: 60px 0;
-    }
-
-    .section-heading h2 {
-        font-size: 27px;
-    }
-
-    .cta h2 {
-        font-size: 26px;
-    }
-
-    .search-box {
-        width: 100%;
-    }
-}
-
-@media(max-width:400px) {
-    .category-grid {
-        grid-template-columns: 1fr;
-    }
+--primary:#173b59;
+--secondary:#286b91;
+--accent:#d7a64b;
+--bg:#f5f6f8;
+--text:#263442;
+--muted:#737e89;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:var(--text);background:white}
+a{text-decoration:none;color:inherit}
+.container{max-width:1200px;margin:auto;padding:0 20px}
+.top{background:#142b40;color:white;padding:10px;font-size:12px}
+.top .container{display:flex;justify-content:space-between}
+header{background:white;box-shadow:0 2px 10px #0001;position:sticky;top:0;z-index:10}
+.nav{height:80px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:23px;font-weight:800;color:var(--primary)}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:var(--accent)}
+nav{display:flex;gap:25px;font-size:13px;font-weight:bold}
+nav a:hover{color:var(--secondary)}
+.menu{display:none;background:none;border:0;font-size:25px}
+.hero{background:linear-gradient(90deg,#122e48ed,#173b5999),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:100px 0}
+.hero h1{font-size:48px;max-width:650px;line-height:1.15;margin:15px 0}
+.hero p{max-width:600px;color:#e4eaf0;margin-bottom:25px}
+.btn{display:inline-block;background:var(--accent);padding:13px 23px;color:#172b3e;font-weight:bold;font-size:12px;border:0;cursor:pointer}
+.section{padding:65px 0}
+.heading{text-align:center;margin-bottom:35px}
+.heading span{color:var(--secondary);font-size:11px;letter-spacing:3px;font-weight:bold}
+.heading h2{font-size:30px;margin:10px 0}
+.heading p{font-size:13px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:245px 1fr;gap:30px}
+.sidebar{border:1px solid #e5e8ec;height:max-content}
+.sidebar h3{background:var(--primary);color:white;padding:16px;font-size:15px}
+.sidebar a{display:block;padding:12px 15px;border-bottom:1px solid #eee;font-size:12px}
+.sidebar a:hover{background:#edf3f7;color:var(--secondary)}
+.catalog-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px;flex-wrap:wrap}
+.search{padding:12px;border:1px solid #ddd;width:270px;max-width:100%}
+.count{font-size:12px;color:var(--muted)}
+.category{margin-bottom:45px;scroll-margin-top:100px}
+.category-title{background:#edf2f6;border-left:4px solid var(--accent);padding:15px 18px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center}
+.category-title h3{font-size:19px;color:var(--primary)}
+.category-title span{font-size:11px;color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.product{border:1px solid #e5e8ec;background:white;transition:.2s}
+.product:hover{box-shadow:0 8px 22px #0001;transform:translateY(-3px)}
+.product img{width:100%;height:165px;object-fit:cover;background:#edf0f3}
+.product-info{padding:17px}
+.product-info small{color:var(--secondary);font-size:10px;font-weight:bold;text-transform:uppercase}
+.product-info h4{font-size:15px;margin:7px 0}
+.specs{font-size:11px;color:var(--muted);line-height:1.8;min-height:40px}
+.price{border-top:1px solid #eee;margin-top:13px;padding-top:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.price strong{font-size:14px;color:var(--primary)}
+.price a{font-size:11px;color:var(--secondary);font-weight:bold}
+.no-result{display:none;padding:30px;text-align:center;color:var(--muted)}
+.about{background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;height:330px;object-fit:cover}
+.about h2{font-size:31px;margin:12px 0}
+.about p{font-size:14px;color:var(--muted);margin-bottom:15px;line-height:1.8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-box{background:var(--bg);padding:28px}
+.contact-box h3{margin-bottom:18px}
+.contact-box input,.contact-box textarea{width:100%;padding:13px;border:1px solid #ddd;margin-bottom:13px;font-family:inherit}
+.contact-box textarea{height:110px}
+.contact-info p{margin:18px 0;color:var(--muted);font-size:14px}
+footer{background:#142b40;color:white;padding:45px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:30px}
+footer h3{margin-bottom:15px}
+footer p,footer a{font-size:12px;color:#c6d0da;line-height:2}
+footer a{display:block}
+.copy{text-align:center;border-top:1px solid #405061;padding-top:18px;font-size:11px;color:#b9c5d1}
+@media(max-width:800px){
+.menu{display:block}
+nav{display:none;position:absolute;top:80px;left:0;width:100%;background:white;padding:20px;flex-direction:column}
+nav.show{display:flex}
+.layout{grid-template-columns:1fr}
+.sidebar{display:grid;grid-template-columns:repeat(2,1fr)}
+.sidebar h3{grid-column:1/-1}
+.products{grid-template-columns:1fr 1fr}
+.about-grid,.contact-grid{grid-template-columns:1fr}
+.hero h1{font-size:36px}
+.footer-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+.products{grid-template-columns:1fr}
+.top .container{flex-direction:column;gap:5px}
 }
 </style>
 </head>
-
 <body>
 
-<div class="topbar">
-    <div class="container">
-        <span>Welcome to DELMOUR LIMITED LTD</span>
-        <span>Professional Products & Supply Solutions</span>
-    </div>
+<div class="top">
+<div class="container">
+<span>Welcome to DELMOUR LIMITED LTD</span>
+<span>For Product Enquiries: info@delmourlimitedltd.com</span>
+</div>
 </div>
 
 <header>
-    <div class="container navbar">
-        <a href="#" class="logo">
-            DELMOUR
-            <small>LIMITED LTD</small>
-        </a>
-
-        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#categories">Categories</a></li>
-            <li><a href="#products">Products</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#contact" class="nav-contact">Get In Touch</a></li>
-        </ul>
-    </div>
+<div class="container nav">
+<a class="logo" href="#">DELMOUR<small>LIMITED LTD</small></a>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+<nav>
+<a href="#">HOME</a>
+<a href="#about">ABOUT US</a>
+<a href="#catalogue">PRODUCT RANGE</a>
+<a href="#contact">CONTACT US</a>
+</nav>
+</div>
 </header>
 
-<!-- HERO -->
-
 <section class="hero">
-    <div class="container">
-        <div class="hero-content">
-            <span class="hero-label">Welcome to Delmour Limited Ltd</span>
-            <h1>Quality Products.<br>Reliable Solutions.</h1>
-            <p>
-                Discover a comprehensive range of industrial products
-                and supply solutions. We are committed to quality,
-                reliability and customer satisfaction.
-            </p>
-            <a href="#products" class="btn">EXPLORE PRODUCTS →</a>
-            <a href="#contact" class="btn btn-outline">CONTACT US</a>
-        </div>
-    </div>
+<div class="container">
+<p>WELCOME TO DELMOUR LIMITED LTD</p>
+<h1>Quality Construction Products & Industrial Solutions</h1>
+<p>Explore our range of waterproofing chemicals, construction materials, concrete admixtures, pigments and specialist products.</p>
+<a class="btn" href="#catalogue">EXPLORE PRODUCT RANGE →</a>
+</div>
 </section>
 
-<!-- FEATURES -->
+<section class="section" id="catalogue">
+<div class="container">
+<div class="heading">
+<span>OUR PRODUCT RANGE</span>
+<h2>Products & Categories</h2>
+<p>Browse our product catalogue and enquire about availability and pricing.</p>
+</div>
 
-<section class="features">
-    <div class="container feature-grid">
-        <div class="feature">
-            <span class="feature-icon">✦</span>
-            <div><strong>Quality Products</strong><small>Carefully selected products</small></div>
-        </div>
-        <div class="feature">
-            <span class="feature-icon">◈</span>
-            <div><strong>Reliable Supply</strong><small>Dependable solutions</small></div>
-        </div>
-        <div class="feature">
-            <span class="feature-icon">◎</span>
-            <div><strong>Customer Focus</strong><small>Service you can trust</small></div>
-        </div>
-        <div class="feature">
-            <span class="feature-icon">✓</span>
-            <div><strong>Professional Support</strong><small>Here to assist you</small></div>
-        </div>
-    </div>
+<div class="layout">
+<aside class="sidebar">
+<h3>Product Categories</h3>
+<a href="#water">Water Proofing</a>
+<a href="#concrete">Concrete Admixture</a>
+<a href="#oxide">Iron Oxide</a>
+<a href="#mortar">Injection Mortar</a>
+<a href="#paint">Exterior Paints</a>
+<a href="#bitumen">Bituminous Coating</a>
+<a href="#drfixit">Dr Fixit Waterproofing Chemicals</a>
+<a href="#tiles">Tile Spacer</a>
+</aside>
+
+<main>
+<div class="catalog-top">
+<span class="count">Product catalogue</span>
+<input class="search" id="search" placeholder="Search products..." oninput="searchProducts()">
+</div>
+
+<div id="catalogue-products">
+
+<!-- WATER PROOFING -->
+<section class="category" id="water">
+<div class="category-title"><h3>Water Proofing</h3><span>16 Products</span></div>
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="APP waterproofing membrane">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>APP Water Proofing Membrane</h4>
+<p class="specs">Thickness: 2mm, 3mm, 4mm, 5mm | Coverage: 107 sq ft | Brand: Tiki</p>
+<div class="price"><strong>₹ 1,800 / sq ft</strong><a href="#contact" onclick="choose('APP Water Proofing Membrane')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80" alt="Tapecrete waterproofing">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Tapecrete Waterproof Coating Chemical</h4>
+<p class="specs">Brand: Cico | Packaging: 20 Kg | Form: Liquid | Acrylic Polymer</p>
+<div class="price"><strong>₹ 3,500 / Kg</strong><a href="#contact" onclick="choose('Tapecrete Waterproof Coating Chemical')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=600&q=80" alt="Crystalline waterproofing">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Crystalline Waterproofing Compound</h4>
+<p class="specs">Brand: Fosroc | Packaging: 15 Kg | Form: Powder | Colour: Grey</p>
+<div class="price"><strong>₹ 90 / Kg</strong><a href="#contact" onclick="choose('Crystalline Waterproofing Compound')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=600&q=80" alt="Waterproofing service">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Waterproofing Applicator Service</h4>
+<p class="specs">Project: Roof | Brand: Fosroc | Labour & Material | Residential and Commercial</p>
+<div class="price"><strong>₹ 25 / sq ft</strong><a href="#contact" onclick="choose('Waterproofing Applicator Service')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Dr Fixit Zycosil">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Dr Fixit Zycosil Plus</h4>
+<p class="specs">Brand: Dr Fixit | Form: Liquid | Application: Exterior Wall</p>
+<div class="price"><strong>₹ 2,300 / Litre</strong><a href="#contact" onclick="choose('Dr Fixit Zycosil Plus')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=600&q=80" alt="Dr Fixit 301">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Dr Fixit 301 PIDICRETE URP</h4>
+<p class="specs">Brand: Dr Fixit | Packaging: 20 L | Coverage: 70–80 sq ft per coat per litre</p>
+<div class="price"><strong>₹ 4,800 / Litre</strong><a href="#contact" onclick="choose('Dr Fixit 301 PIDICRETE URP')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80" alt="Fosroc Brushbond">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Fosroc Brushbond RFX</h4>
+<p class="specs">Packaging: 5kg + 1.71kg | Waterproofing coating</p>
+<div class="price"><strong>₹ 2,300 / Kg</strong><a href="#contact" onclick="choose('Fosroc Brushbond RFX')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Silicone repellent">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Silicone Repellent Water</h4>
+<p class="specs">Brand: Dr Fixit | Packaging: 4 and 20 Litres | Application: Brick and Stone</p>
+<div class="price"><strong>₹ 320 / Litre</strong><a href="#contact" onclick="choose('Silicone Repellent Water')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=600&q=80" alt="STARPROOF coating">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>STARPROOF Resin Based Waterproof Coating</h4>
+<p class="specs">Brand: STARPROOF | Packaging: 20 L | Colour: White</p>
+<div class="price"><strong>₹ 300 / Kg</strong><a href="#contact" onclick="choose('STARPROOF Resin Based Waterproof Coating')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="Liquid Chryso">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Liquid Chryso Armourcrete</h4>
+<p class="specs">Brand: CHRYSO | Pack Size: 1, 5 and 20 Litres | Application: Terrace</p>
+<div class="price"><strong>₹ 250 / Kg</strong><a href="#contact" onclick="choose('Liquid Chryso Armourcrete')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Conplast WL Xtra">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Fosroc Conplast WL Xtra</h4>
+<p class="specs">Liquid waterproofing compound | Packaging: 10kg</p>
+<div class="price"><strong>₹ 85 / Litre</strong><a href="#contact" onclick="choose('Fosroc Conplast WL Xtra')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=600&q=80" alt="Integral waterproofing">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Liquid Integral Waterproofing Compound</h4>
+<p class="specs">Brand: Chryso | Packaging: 1, 5, 20 and 200 Kg | Shelf Life: 12 months</p>
+<div class="price"><strong>₹ 250 / Litre</strong><a href="#contact" onclick="choose('Liquid Integral Waterproofing Compound')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="STARPROOF bituminous">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>STARPROOF Bituminous Elastomeric Liquid Membrane</h4>
+<p class="specs">Brand: STARPROOF | Product Type: Waterproof Coating | Colour: Black</p>
+<div class="price"><strong>₹ 320 / Kg</strong><a href="#contact" onclick="choose('STARPROOF Bituminous Elastomeric Liquid Membrane')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Water based elastomeric">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Water Based Elastomeric Damproof</h4>
+<p class="specs">Brand: Murabbi Paints | Application: Terrace and Exterior | Colour: White</p>
+<div class="price"><strong>₹ 200 / Litre</strong><a href="#contact" onclick="choose('Water Based Elastomeric Damproof')">GET QUOTE →</a></div>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=600&q=80" alt="Zydex Zycosil">
+<div class="product-info">
+<small>Water Proofing</small>
+<h4>Zydex Zycosil Plus</h4>
+<p class="specs">Brand: Zydex | Packaging: 1 Litre | Coverage: 500 sq ft per litre</p>
+<div class="price"><strong>₹ 2,300 / Litre</strong><a href="#contact" onclick="choose('Zydex Zycosil Plus')">GET QUOTE →</a></div>
+</div>
+</div>
+
+</div>
 </section>
 
-<!-- CATEGORIES -->
-
-<section class="section" id="categories">
-    <div class="container">
-        <div class="section-heading">
-            <span>Explore Our Range</span>
-            <h2>Our Product Categories</h2>
-            <p>Explore our range of products and industrial solutions.</p>
-        </div>
-
-        <div class="category-grid">
-            <a href="#products" class="category-card" onclick="filterProducts('Pumps')">
-                <div class="category-icon">⚙️</div>
-                <h3>Pumps</h3>
-                <p>Industrial pumping solutions</p>
-            </a>
-
-            <a href="#products" class="category-card" onclick="filterProducts('Motors')">
-                <div class="category-icon">🔧</div>
-                <h3>Motors</h3>
-                <p>Reliable motor equipment</p>
-            </a>
-
-            <a href="#products" class="category-card" onclick="filterProducts('Valves')">
-                <div class="category-icon">◉</div>
-                <h3>Valves</h3>
-                <p>Flow control solutions</p>
-            </a>
-
-            <a href="#products" class="category-card" onclick="filterProducts('Gear Boxes')">
-                <div class="category-icon">⚙</div>
-                <h3>Gear Boxes</h3>
-                <p>Industrial transmission equipment</p>
-            </a>
-        </div>
-    </div>
+<!-- CONCRETE ADMIXTURE -->
+<section class="category" id="concrete">
+<div class="category-title"><h3>Concrete Admixture</h3><span>7 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Fosroc Cebex"><div class="product-info"><small>Concrete Admixture</small><h4>Fosroc Cebex 100</h4><p class="specs">Concrete admixture and grout additive.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Fosroc Cebex 100')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=600&q=80" alt="Reliance Recron Fibre"><div class="product-info"><small>Concrete Admixture</small><h4>Reliance Recron Fibre</h4><p class="specs">Fibre reinforcement for concrete applications.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Reliance Recron Fibre')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Superplasticizer"><div class="product-info"><small>Concrete Admixture</small><h4>Superplasticizer Admixture</h4><p class="specs">Concrete workability and admixture solution.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Superplasticizer Admixture')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Concrete Pumping Primer"><div class="product-info"><small>Concrete Admixture</small><h4>Concrete Pumping Primer</h4><p class="specs">Product for concrete pumping applications.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Concrete Pumping Primer')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Fosroc Shuttering Oil"><div class="product-info"><small>Concrete Admixture</small><h4>Fosroc Shuttering Oil</h4><p class="specs">Formwork release oil for construction use.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Fosroc Shuttering Oil')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="SBR Latex"><div class="product-info"><small>Concrete Admixture</small><h4>SBR Latex</h4><p class="specs">Polymer bonding and repair application.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('SBR Latex')">GET QUOTE →</a></div></div></div>
+</div>
 </section>
 
-<!-- ABOUT -->
+<!-- IRON OXIDE -->
+<section class="category" id="oxide">
+<div class="category-title"><h3>Iron Oxide</h3><span>7 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Tata Red Excel"><div class="product-info"><small>Iron Oxide</small><h4>Tata Red Excel Synthetic Oxide</h4><p class="specs">Synthetic red oxide pigment.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Tata Red Excel Synthetic Oxide')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Tata Pigment"><div class="product-info"><small>Iron Oxide</small><h4>Tata Pigment Synthetic Red Oxide</h4><p class="specs">Synthetic red pigment.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Tata Pigment Synthetic Red Oxide')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Black Iron Oxide"><div class="product-info"><small>Iron Oxide</small><h4>Black Iron Oxide</h4><p class="specs">Black pigment for industrial applications.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Black Iron Oxide')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Tata Red Iron Oxide"><div class="product-info"><small>Iron Oxide</small><h4>Tata Red Iron Oxide T 130</h4><p class="specs">Red iron oxide pigment.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Tata Red Iron Oxide T 130')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80" alt="Yellow Iron Oxide"><div class="product-info"><small>Iron Oxide</small><h4>Yellow Iron Oxide</h4><p class="specs">Yellow iron oxide pigment.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Yellow Iron Oxide')">GET QUOTE →</a></div></div></div>
+</div>
+</section>
+
+<!-- INJECTION MORTAR -->
+<section class="category" id="mortar">
+<div class="category-title"><h3>Injection Mortar</h3><span>6 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Fischer FIS V 360"><div class="product-info"><small>Injection Mortar</small><h4>Fischer Injection Mortar Fis V 360</h4><p class="specs">Chemical anchoring and fixing mortar.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Fischer Injection Mortar Fis V 360')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=600&q=80" alt="Epoxy Fischer"><div class="product-info"><small>Injection Mortar</small><h4>Epoxy Fischer 360</h4><p class="specs">Epoxy anchoring product.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Epoxy Fischer 360')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80" alt="Fischer Chemical"><div class="product-info"><small>Injection Mortar</small><h4>Fischer Chemical Fis V 360 S</h4><p class="specs">Chemical fixing and anchoring system.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Fischer Chemical Fis V 360 S')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Wurth WIT PE"><div class="product-info"><small>Injection Mortar</small><h4>Wurth WIT-PE 1000</h4><p class="specs">Chemical anchoring system.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Wurth WIT-PE 1000')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=600&q=80" alt="Rebaring Chemicals"><div class="product-info"><small>Injection Mortar</small><h4>Rebaring Chemicals</h4><p class="specs">Chemical solutions for rebar anchoring.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Rebaring Chemicals')">GET QUOTE →</a></div></div></div>
+</div>
+</section>
+
+<!-- EXTERIOR PAINTS -->
+<section class="category" id="paint">
+<div class="category-title"><h3>Exterior Paints</h3><span>5 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Epoxy Metal Primer"><div class="product-info"><small>Exterior Paints</small><h4>Epoxy Metal Primer</h4><p class="specs">Protective metal primer.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Epoxy Metal Primer')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Zinc Chromate"><div class="product-info"><small>Exterior Paints</small><h4>Zinc Chromate Yellow Primer</h4><p class="specs">Yellow protective primer.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Zinc Chromate Yellow Primer')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Snowcem Sandtex"><div class="product-info"><small>Exterior Paints</small><h4>Snowcem Sandtex Matt</h4><p class="specs">Exterior matt paint product.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Snowcem Sandtex Matt')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Snowcem Unigloss"><div class="product-info"><small>Exterior Paints</small><h4>Gloss Oil Based Snowcem Unigloss</h4><p class="specs">Oil based gloss paint.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Gloss Oil Based Snowcem Unigloss')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80" alt="Snowcem Plus"><div class="product-info"><small>Exterior Paints</small><h4>SNOWCEM Plus Cement Paint</h4><p class="specs">Cement-based paint.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('SNOWCEM Plus Cement Paint')">GET QUOTE →</a></div></div></div>
+</div>
+</section>
+
+<!-- BITUMINOUS -->
+<section class="category" id="bitumen">
+<div class="category-title"><h3>Bituminous Coating</h3><span>4 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Bitumen Primer"><div class="product-info"><small>Bituminous Coating</small><h4>Waterproofing Bitumen Primer</h4><p class="specs">Bitumen-based primer for waterproofing.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Waterproofing Bitumen Primer')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="ShaliTex Primer"><div class="product-info"><small>Bituminous Coating</small><h4>ShaliTex Primer (Bitumen Primer)</h4><p class="specs">Bituminous surface primer.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('ShaliTex Primer')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="STP Tar Plastic"><div class="product-info"><small>Bituminous Coating</small><h4>STP Tar Plastic</h4><p class="specs">Bituminous coating material.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('STP Tar Plastic')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Shalimastic"><div class="product-info"><small>Bituminous Coating</small><h4>Shalimastic HD Coating</h4><p class="specs">Heavy duty bituminous protective coating.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Shalimastic HD Coating')">GET QUOTE →</a></div></div></div>
+</div>
+</section>
+
+<!-- DR FIXIT -->
+<section class="category" id="drfixit">
+<div class="category-title"><h3>Dr Fixit Waterproofing Chemicals</h3><span>3 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Dr Fixit Waterproofing"><div class="product-info"><small>Dr Fixit</small><h4>Dr Fixit Waterproofing Chemicals Supplier</h4><p class="specs">Waterproofing chemical range.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Dr Fixit Waterproofing Chemicals')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="Dr Fixit Madhya Pradesh"><div class="product-info"><small>Dr Fixit</small><h4>Dr Fixit Waterproofing Chemicals Supplier in Madhya Pradesh</h4><p class="specs">Dr Fixit waterproofing product range.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Dr Fixit Waterproofing Chemicals')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Dr Fixit Chemicals"><div class="product-info"><small>Dr Fixit</small><h4>Dr Fixit Waterproofing Chemicals</h4><p class="specs">Construction waterproofing products.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Dr Fixit Waterproofing Chemicals')">GET QUOTE →</a></div></div></div>
+</div>
+</section>
+
+<!-- TILE SPACER -->
+<section class="category" id="tiles">
+<div class="category-title"><h3>Tile Spacer</h3><span>3 Products</span></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="Plastic Tile Leveller"><div class="product-info"><small>Tile Spacer</small><h4>Plastic Tile Leveller</h4><p class="specs">Tile levelling accessory.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Plastic Tile Leveller')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="Tiles Leveler Wedge"><div class="product-info"><small>Tile Spacer</small><h4>Tiles Leveler Wedge</h4><p class="specs">Tile levelling wedge accessory.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('Tiles Leveler Wedge')">GET QUOTE →</a></div></div></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" alt="PVC Tile Spacer"><div class="product-info"><small>Tile Spacer</small><h4>PVC White Tile Spacer</h4><p class="specs">PVC tile spacer accessory.</p><div class="price"><strong>Get Latest Price</strong><a href="#contact" onclick="choose('PVC White Tile Spacer')">GET QUOTE →</a></div></div></div>
+</div>
+</section>
+
+</div>
+<div class="no-result" id="noResult">No matching products found.</div>
+</main>
+</div>
+</div>
+</section>
 
 <section class="section about" id="about">
-    <div class="container about-grid">
-        <div class="about-image">
-            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85" alt="Industrial equipment">
-        </div>
-
-        <div class="about-content">
-            <span>ABOUT OUR COMPANY</span>
-            <h2>Your Trusted Partner for Quality Products</h2>
-            <p>
-                DELMOUR LIMITED LTD is focused on providing quality
-                products and dependable supply solutions to customers.
-            </p>
-            <p>
-                We aim to make sourcing easier by bringing a diverse
-                range of products together with professional customer
-                support and a commitment to customer satisfaction.
-            </p>
-
-            <ul class="about-list">
-                <li>Wide range of product solutions</li>
-                <li>Commitment to quality</li>
-                <li>Customer-focused service</li>
-                <li>Reliable product sourcing</li>
-            </ul>
-
-            <a href="#contact" class="btn">LEARN MORE</a>
-        </div>
-    </div>
+<div class="container about-grid">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85" alt="Construction and industrial materials">
+<div>
+<span style="color:var(--secondary);font-size:11px;letter-spacing:3px;font-weight:bold">ABOUT US</span>
+<h2>DELMOUR LIMITED LTD</h2>
+<p>We offer a product catalogue covering construction chemicals, waterproofing materials, concrete admixtures, pigments, injection mortar, paints and specialist construction products.</p>
+<p>Our focus is on making product sourcing convenient and providing customers with a straightforward enquiry experience.</p>
+<a href="#contact" class="btn">CONTACT OUR TEAM</a>
+</div>
+</div>
 </section>
-
-<!-- PRODUCTS -->
-
-<section class="section products" id="products">
-    <div class="container">
-        <div class="section-heading">
-            <span>Our Catalogue</span>
-            <h2>Featured Products</h2>
-            <p>Browse our selection of industrial products.</p>
-        </div>
-
-        <div class="product-tools">
-            <input type="search" id="searchInput" class="search-box"
-            placeholder="Search products..." oninput="searchProducts()">
-
-            <div class="filter-buttons">
-                <button class="filter-btn active" onclick="filterProducts('All',this)">All</button>
-                <button class="filter-btn" onclick="filterProducts('Pumps',this)">Pumps</button>
-                <button class="filter-btn" onclick="filterProducts('Motors',this)">Motors</button>
-                <button class="filter-btn" onclick="filterProducts('Valves',this)">Valves</button>
-                <button class="filter-btn" onclick="filterProducts('Gear Boxes',this)">Gear Boxes</button>
-            </div>
-        </div>
-
-        <div class="product-grid" id="productGrid">
-
-            <div class="product-card" data-category="Pumps">
-                <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=80" alt="Centrifugal Pump">
-                </div>
-                <div class="product-info">
-                    <span class="product-category">Pumps</span>
-                    <h3>Centrifugal Pumps</h3>
-                    <p>Industrial pumping equipment for a range of applications.</p>
-                    <div class="product-action">
-                        <a href="#contact" onclick="selectProduct('Centrifugal Pumps')">ENQUIRE NOW →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="product-card" data-category="Pumps">
-                <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=80" alt="Industrial pump">
-                </div>
-                <div class="product-info">
-                    <span class="product-category">Pumps</span>
-                    <h3>End Suction Pumps</h3>
-                    <p>Versatile pumping equipment for industrial requirements.</p>
-                    <div class="product-action">
-                        <a href="#contact" onclick="selectProduct('End Suction Pumps')">ENQUIRE NOW →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="product-card" data-category="Pumps">
-                <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=80" alt="Industrial equipment">
-                </div>
-                <div class="product-info">
-                    <span class="product-category">Pumps</span>
-                    <h3>Multistage Pumps</h3>
-                    <p>Designed for demanding fluid transfer applications.</p>
-                    <div class="product-action">
-                        <a href="#contact" onclick="selectProduct('Multistage Pumps')">ENQUIRE NOW →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="product-card" data-category="Motors">
-                <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=700&q=80" alt="Electric motor equipment">
-                </div>
-                <div class="product-info">
-                    <span class="product-category">Motors</span>
-                    <h3>Electric Motors</h3>
-                    <p>Motor solutions for various industrial applications.</p>
-                    <div class="product-action">
-                        <a href="#contact" onclick="selectProduct('Electric Motors')">ENQUIRE NOW →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="product-card" data-category="Valves">
-                <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80" alt="Industrial valve">
-                </div>
-                <div class="product-info">
-                    <span class="product-category">Valves</span>
-                    <h3>Industrial Valves</h3>
-                    <p>Flow management and control equipment.</p>
-                    <div class="product-action">
-                        <a href="#contact" onclick="selectProduct('Industrial Valves')">ENQUIRE NOW →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="product-card" data-category="Gear Boxes">
-                <div class="product-image">
-                    <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=700&q=80" alt="Industrial machinery">
-                </div>
-                <div class="product-info">
-                    <span class="product-category">Gear Boxes</span>
-                    <h3>Industrial Gear Boxes</h3>
-                    <p>Transmission equipment for industrial operations.</p>
-                    <div class="product-action">
-                        <a href="#contact" onclick="selectProduct('Industrial Gear Boxes')">ENQUIRE NOW →</a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="no-products" id="noProducts">
-            No matching products found. Please try another search.
-        </div>
-    </div>
-</section>
-
-<!-- CALL TO ACTION -->
-
-<section class="cta">
-    <div class="container">
-        <h2>Looking for the Right Product?</h2>
-        <p>Get in touch with our team for product enquiries and assistance.</p>
-        <a href="#contact" class="btn">SEND AN ENQUIRY →</a>
-    </div>
-</section>
-
-<!-- CONTACT -->
 
 <section class="section" id="contact">
-    <div class="container">
-        <div class="section-heading">
-            <span>Get In Touch</span>
-            <h2>Contact Our Team</h2>
-            <p>Have a question? Send us your enquiry.</p>
-        </div>
-
-        <div class="contact-grid">
-
-            <div class="contact-details">
-                <h3>Let's Discuss Your Requirements</h3>
-                <p>
-                    Contact DELMOUR LIMITED LTD for product
-                    information, availability and business enquiries.
-                </p>
-
-                <div class="contact-item">
-                    <span>✉️</span>
-                    <div>
-                        <strong>Email Address</strong>
-                        <small>YOUR_EMAIL@example.com</small>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <span>☎️</span>
-                    <div>
-                        <strong>Phone Number</strong>
-                        <small>YOUR_PHONE_NUMBER</small>
-                    </div>
-                </div>
-
-                <div class="contact-item">
-                    <span>⌖</span>
-                    <div>
-                        <strong>Business Address</strong>
-                        <small>YOUR BUSINESS ADDRESS</small>
-                    </div>
-                </div>
-            </div>
-
-            <form class="contact-form" onsubmit="sendEnquiry(event)">
-                <h3>Send Us An Enquiry</h3>
-
-                <input type="text" id="name" placeholder="Your Name" required>
-                <input type="email" id="email" placeholder="Your Email Address" required>
-                <input type="text" id="subject" placeholder="Subject" required>
-                <textarea id="message" placeholder="Write your message..." required></textarea>
-
-                <button type="submit" class="btn">SEND MESSAGE →</button>
-            </form>
-
-        </div>
-    </div>
+<div class="container">
+<div class="heading">
+<span>GET IN TOUCH</span>
+<h2>Contact DELMOUR LIMITED LTD</h2>
+<p>Send us your product requirements and enquiries.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<h2>Product Enquiries</h2>
+<p><strong>Email:</strong><br>info@delmourlimitedltd.com</p>
+<p><strong>Website:</strong><br>www.delmourlimitedltd.com</p>
+<p>For current prices, specifications, bulk orders and product availability, contact our team.</p>
+</div>
+<form class="contact-box" onsubmit="sendEmail(event)">
+<h3>Send an Enquiry</h3>
+<input id="name" placeholder="Your Name" required>
+<input id="email" type="email" placeholder="Your Email" required>
+<input id="subject" placeholder="Subject" required>
+<textarea id="message" placeholder="Describe your requirements..." required></textarea>
+<button class="btn" type="submit">SEND ENQUIRY →</button>
+</form>
+</div>
+</div>
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-    <div class="container">
-        <div class="footer-grid">
-
-            <div>
-                <h3>DELMOUR LIMITED LTD</h3>
-                <p>
-                    Your business partner for quality products,
-                    professional solutions and dependable supply.
-                </p>
-            </div>
-
-            <div>
-                <h3>Quick Links</h3>
-                <a href="#">Home</a>
-                <a href="#about">About Us</a>
-                <a href="#categories">Categories</a>
-                <a href="#products">Our Products</a>
-                <a href="#contact">Contact</a>
-            </div>
-
-            <div>
-                <h3>Our Categories</h3>
-                <a href="#products">Pumps</a>
-                <a href="#products">Motors</a>
-                <a href="#products">Valves</a>
-                <a href="#products">Gear Boxes</a>
-            </div>
-
-        </div>
-
-        <div class="copyright">
-            © <span id="year"></span> DELMOUR LIMITED LTD. All Rights Reserved.
-        </div>
-    </div>
+<div class="container">
+<div class="footer-grid">
+<div><h3>DELMOUR LIMITED LTD</h3><p>Construction chemicals, waterproofing products and specialist construction materials.</p><p>Email: info@delmourlimitedltd.com</p></div>
+<div><h3>Quick Links</h3><a href="#">Home</a><a href="#about">About Us</a><a href="#catalogue">Product Range</a><a href="#contact">Contact Us</a></div>
+<div><h3>Product Range</h3><a href="#water">Water Proofing</a><a href="#concrete">Concrete Admixture</a><a href="#oxide">Iron Oxide</a><a href="#mortar">Injection Mortar</a><a href="#paint">Exterior Paints</a></div>
+</div>
+<div class="copy">© <span id="year"></span> DELMOUR LIMITED LTD. All Rights Reserved.</div>
+</div>
 </footer>
 
 <script>
+document.getElementById("year").textContent=new Date().getFullYear();
 
-function toggleMenu() {
-    document.getElementById("navLinks").classList.toggle("show");
+function choose(product){
+document.getElementById("subject").value="Product Enquiry: "+product;
+document.getElementById("message").value="I am interested in "+product+". Please provide the latest price, specifications and availability.";
 }
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        document.getElementById("navLinks").classList.remove("show");
-    });
+function searchProducts(){
+const query=document.getElementById("search").value.toLowerCase();
+let count=0;
+document.querySelectorAll(".product").forEach(card=>{
+const match=card.innerText.toLowerCase().includes(query);
+card.style.display=match?"":"none";
+if(match)count++;
 });
-
-function filterProducts(category, button) {
-
-    const cards = document.querySelectorAll(".product-card");
-
-    cards.forEach(card => {
-        const match = category === "All" || card.dataset.category === category;
-        card.style.display = match ? "block" : "none";
-    });
-
-    document.querySelectorAll(".filter-btn").forEach(btn => {
-        btn.classList.remove("active");
-    });
-
-    if(button) {
-        button.classList.add("active");
-    } else {
-        document.querySelectorAll(".filter-btn").forEach(btn => {
-            if(btn.textContent.trim() === category) {
-                btn.classList.add("active");
-            }
-        });
-    }
-
-    document.getElementById("noProducts").style.display =
-        [...cards].some(card => card.style.display !== "none") ? "none" : "block";
+document.querySelectorAll(".category").forEach(section=>{
+section.style.display=[...section.querySelectorAll(".product")].some(p=>p.style.display!=="none")?"":"none";
+});
+document.getElementById("noResult").style.display=count?"none":"block";
 }
 
-function searchProducts() {
-
-    const query = document.getElementById("searchInput").value.toLowerCase();
-    const cards = document.querySelectorAll(".product-card");
-
-    cards.forEach(card => {
-        const match = card.textContent.toLowerCase().includes(query);
-        card.style.display = match ? "block" : "none";
-    });
-
-    document.querySelectorAll(".filter-btn").forEach(btn => {
-        btn.classList.remove("active");
-    });
-
-    document.getElementById("noProducts").style.display =
-        [...cards].some(card => card.style.display !== "none") ? "none" : "block";
+function sendEmail(e){
+e.preventDefault();
+const subject=document.getElementById("subject").value;
+const body="Name: "+document.getElementById("name").value+
+"\nEmail: "+document.getElementById("email").value+
+"\n\n"+document.getElementById("message").value;
+window.location.href="mailto:info@delmourlimitedltd.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
 }
-
-function selectProduct(product) {
-    document.getElementById("subject").value = "Product Enquiry: " + product;
-    document.getElementById("message").value =
-        "I would like more information about " + product + ".";
-}
-
-function sendEnquiry(event) {
-    event.preventDefault();
-
-    const name = document.getElementById("name").value;
-    const email = document.getElementById("email").value;
-    const subject = document.getElementById("subject").value;
-    const message = document.getElementById("message").value;
-
-    const recipient = "YOUR_EMAIL@example.com";
-
-    const body =
-        "Name: " + name + "%0D%0A" +
-        "Email: " + email + "%0D%0A%0D%0A" +
-        message;
-
-    window.location.href =
-        "mailto:" + recipient +
-        "?subject=" + encodeURIComponent(subject) +
-        "&body=" + body;
-}
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
 </script>
-
 </body>
 </html>
